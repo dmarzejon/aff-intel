@@ -13,7 +13,7 @@
 | `descript` | Descript | `#AFFILIATE:descript` | _pending_ | Descript Creator/Pro |
 | `capcut` | CapCut | `#AFFILIATE:capcut` | _pending_ | CapCut Pro |
 | `midjourney` | Midjourney | `#AFFILIATE:midjourney` | _pending_ | Midjourney subscription |
-| `cursor` | Cursor | `#AFFILIATE:cursor` | _pending_ | Cursor Pro / Business |
+| `cursor` | Grok Build (formerly Cursor) | `#AFFILIATE:cursor` | _pending_ | Renamed Grok Build on Nov 30, 2026; new buyers via The X Subscription (Plus/Premium/Super/Ultra), legacy Cursor Pro/Pro+/Ultra continue. Slug kept stable |
 | `github-copilot` | GitHub Copilot | `#AFFILIATE:github-copilot` | _pending_ | Copilot Individual/Business |
 | `convertkit` | ConvertKit (Kit) | `#AFFILIATE:convertkit` | _pending_ | Kit / ConvertKit creator plan |
 | `beehiiv` | Beehiiv | `#AFFILIATE:beehiiv` | _pending_ | Beehiiv Scale / Max |
@@ -54,7 +54,7 @@ Affiliate Bot should rewrite `href="#AFFILIATE:<slug>"` → live URL and optiona
 | descript | https://www.descript.com/ |
 | capcut | https://www.capcut.com/ |
 | midjourney | https://www.midjourney.com/ |
-| cursor | https://cursor.com/ |
+| cursor | https://grok.com/product/build (cursor.com still resolves) |
 | github-copilot | https://github.com/features/copilot |
 | convertkit | https://kit.com/ |
 | beehiiv | https://www.beehiiv.com/ |
