@@ -31,6 +31,8 @@
 | `otter` | Otter.ai | `#AFFILIATE:otter` | _pending_ | Otter Pro / Business (AI meeting notes; Black Friday 50% off annual with code) — partner link TBD |
 | `fireflies` | Fireflies.ai | `#AFFILIATE:fireflies` | _pending_ | Fireflies Pro / Business (AI meeting notes) — partner link TBD |
 | `fathom` | Fathom | `#AFFILIATE:fathom` | _pending_ | Fathom Team / Business (AI meeting notes) — partner link TBD |
+| `amazon-bedrock` | Amazon Bedrock | `#AFFILIATE:amazon-bedrock` | _pending_ | AWS pay-per-token model API (Amazon Ergo $1/$3, Claude, OpenAI Daybreak models) — partner link TBD |
+| `kiro` | Kiro (AWS) | `#AFFILIATE:kiro` | _pending_ | Kiro Pro $20 / Pro+ $40 / Pro Max $100 / Power $200 credit plans (Amazon Ergo preview at 1.2x credits) — partner link TBD |
 
 ## Placeholder convention
 
@@ -71,3 +73,5 @@ Affiliate Bot should rewrite `href="#AFFILIATE:<slug>"` → live URL and optiona
 | otter | https://otter.ai/ |
 | fireflies | https://fireflies.ai/ |
 | fathom | https://www.fathom.ai/ |
+| amazon-bedrock | https://aws.amazon.com/bedrock/ |
+| kiro | https://kiro.dev/pricing/ |

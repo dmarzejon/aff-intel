@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon Ergo Is Out: $1/$3 Open-Weights Coding Model on Bedrock, OpenRouter and Kiro. Is It a Better Buy Than Kimi K3.1 Pro, GLM-5.4, Qwen4-Max, Step 5 or Claude Opus 5.5? (Dec 2026) — Aff Intel</title>
+  <meta name="description" content="Amazon released Ergo on Dec 1, 2026 at re:Invent: a 1.1T-parameter (55B active) open-weights model for coding and agents, $1 input / $3 output per million tokens ($0.03 cached) on Amazon Bedrock and OpenRouter, 1M context, text only, weights on Hugging Face (626 GB MXFP4). Artificial Analysis scores it 38 at $1.67 per task, the top US open model but behind Kimi K3.1 Pro (47). In Kiro it's a limited preview at 1.2x credits on paid plans. How it compares with Kimi K3.1 Pro, GLM-5.4, Qwen4-Max, Step 5 and Claude Opus 5.5, and where to use it." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Aff <span>Intel</span></a>
+      <nav>
+        <a href="../">Reviews</a>
+        <a href="../affiliates.md">Affiliates</a>
+        <a href="../DISCLOSURE.md">Disclosure</a>
+      </nav>
+    </header>
+    <aside class="disclosure" role="note">
+      <strong>Affiliate disclosure:</strong> We may earn a commission if you buy through links on this site, at no extra cost to you.
+      See the full <a href="../DISCLOSURE.md">FTC disclosure</a>.
+    </aside>
+    <article class="post">
+<p class="meta">Comparison · Dec 2, 2026 · Amazon Ergo · Amazon Bedrock · Kiro · OpenRouter · Kimi K3.1 Pro · GLM-5.4 · Qwen4-Max · StepFun Step 5 · Claude Opus 5.5 · Artificial Analysis</p>
+<h1>Amazon Ergo is out: a $1/$3 open-weights coding model on Bedrock, OpenRouter and Kiro. Is it a better buy than Kimi K3.1 Pro, GLM-5.4, Qwen4-Max, Step 5 or Claude Opus 5.5? (Dec 2026)</h1>
+<p>On <strong>Tuesday, Dec 1</strong>, at AWS re:Invent, Amazon released <strong>Ergo</strong> (<code>amazon.ergo-1.0</code>), its first open-weights frontier model, built for coding and agent work. Andy Jassy's <a href="https://x.com/ajassy/status/2127848356768837910">launch post</a> passed 140,000 views and Artificial Analysis's <a href="https://x.com/ArtificialAnlys/status/2127880592868229498">benchmark thread</a> passed 160,000 by early Dec 2. The pitch: open weights, a 1M context, and a price of <strong>$1 per million input tokens and $3 per million output tokens</strong>. People are asking <strong>what it costs, where you can use it, whether it beats Kimi K3.1 Pro, and whether it can replace Claude for coding.</strong> We read Amazon's announcement, the Bedrock model card and pricing page, the Hugging Face model card, Kiro's blog, docs and pricing page, OpenRouter's listing, Artificial Analysis's model pages, Z.ai's GLM-5.4 docs, and GitHub Copilot's and Grok Build's model tables on the morning of Dec 2.</p>
+
+<h2>Quick verdict</h2>
+<div class="verdict"><strong>You want a cheap, fast model for coding agents and pay per token:</strong> Ergo is worth trying. At $1/$3 it costs half of Kimi K3.1 Pro's input price and less than a third of its output price ($2/$10). Artificial Analysis measured <strong>$1.67 and 8.4 minutes per Intelligence Index task</strong>. Kimi took $3.68 and 35.3 minutes.
+<strong>You want the smartest open model:</strong> that's still Kimi K3.1 Pro. Artificial Analysis scores Kimi <strong>47</strong> and Ergo <strong>38</strong>, and Amazon's own table has Kimi ahead on DeepSWE (77.9 vs 74.2) and Terminal-Bench 4.0 (63.3 vs 46.2). Ergo is the top <em>US</em> open model, 7 points ahead of Inkling 2 Small.
+<strong>You use Claude Code or Codex:</strong> Ergo isn't a drop-in Opus replacement. AA has Opus 5.5 at 59. But it's about a sixth of the cost per AA task ($1.67 vs $10.04), so it's a good choice for cheap sub-agents and retries. Claude Code needs a LiteLLM proxy to use it.
+<strong>You use Kiro:</strong> Ergo is a limited preview on paid plans (Pro $20 and up) at <strong>1.2x</strong> the credits of Auto. Opus 5.5 is 2x. Not on Free; US inference only.
+<strong>You need images or a fixed per-token price with no reasoning overhead:</strong> look elsewhere. Ergo is <strong>text only</strong> and always reasons. AA found it very verbose (171M output tokens for the index).</div>
+<div class="btn-row">
+  <a class="btn primary" href="#AFFILIATE:amazon-bedrock" rel="sponsored noopener">Amazon Bedrock</a>
+  <a class="btn primary" href="#AFFILIATE:openrouter" rel="sponsored noopener">OpenRouter</a>
+  <a class="btn primary" href="#AFFILIATE:kiro" rel="sponsored noopener">Kiro</a>
+  <a class="btn primary" href="#AFFILIATE:kimi" rel="sponsored noopener">Kimi</a>
+</div>
+
+<h2>What launched</h2>
+<ul class="clean">
+  <li><strong>The model:</strong> a mixture-of-experts transformer with <strong>1.1 trillion total and 55 billion active parameters</strong> (256 routed experts, 8 active per token, plus 1 shared), 1M-token context, up to 128K output tokens, text in and text out. Amazon says it's built for software engineering and long-running agent tasks</li>
+  <li><strong>Open weights:</strong> on Hugging Face under <code>Amazon-FMR/Ergo</code>: <strong>626 GB</strong> in MXFP4, 1.17 TB in MXFP8, 2.22 TB in BF16. SGLang and vLLM support it from day one. The <strong>Amazon Ergo Open-Weights License</strong> is free; Amazon says you can run, fine-tune, modify, redistribute and build it into commercial products if you follow its acceptable use policy</li>
+  <li><strong>Amazon Bedrock:</strong> generally available, cross-region inference only (<code>global.amazon.ergo-1.0</code> or <code>us.amazon.ergo-1.0</code>). Amazon says it runs at "over 400 output tokens per second" on Trainium3 with zero data retention</li>
+  <li><strong>Turbo mode:</strong> 2,200 output tokens per second on Trainium3SR, in <strong>limited preview, pricing to be announced</strong></li>
+  <li><strong>Coding tools:</strong> Amazon says it works with Claude Code (through a LiteLLM proxy), Codex, OpenCode and Kiro. Kiro added it on Dec 1. As of about 3:30 AM CT Dec 2, GitHub Copilot's and Grok Build's model and pricing tables didn't list it</li>
+  <li><strong>OpenRouter:</strong> listed as <code>amazon/ergo-1.0</code> at $1 / $3 ($0.03 cached), 1M context, 131K max output</li>
+</ul>
+
+<h2>Price and benchmarks side by side</h2>
+<table>
+  <thead><tr><th></th><th>Amazon Ergo</th><th>Kimi K3.1 Pro</th><th>GLM-5.4</th><th>Qwen4-Max</th><th>StepFun Step 5</th><th>Claude Opus 5.5</th></tr></thead>
+  <tbody>
+    <tr><td>API price per 1M tokens (in / out)</td><td>$1 / $3 (Bedrock Global, OpenRouter) · $1.10 / $3.30 (Bedrock US)</td><td>$2 / $10</td><td>$1.40 / $4.40 (Z.ai)</td><td>$1.50 / $4.50</td><td>$1.00 / $2.70</td><td>$4 / $20</td></tr>
+    <tr><td>Cached input</td><td>$0.03</td><td>$0.20</td><td>$0.26</td><td>$0.075</td><td>$0.10</td><td>See Anthropic's cache pricing</td></tr>
+    <tr><td>Open weights</td><td>Yes (626 GB MXFP4)</td><td>Yes (~1.56 TB MXFP4, license guardrails)</td><td>Not yet ("after safety hardening")</td><td>No</td><td>No</td><td>No</td></tr>
+    <tr><td>Input</td><td>Text</td><td>See Moonshot docs</td><td>Text, image, video, file</td><td>Text, image, video</td><td>Text, image</td><td>See Anthropic docs</td></tr>
+    <tr><td>Artificial Analysis Intelligence Index</td><td>38</td><td>47</td><td>Not listed when we checked</td><td>43</td><td>40</td><td>59</td></tr>
+    <tr><td>AA cost per index task</td><td>$1.67</td><td>$3.68</td><td>–</td><td>$3.27</td><td>$2.53</td><td>$10.04</td></tr>
+    <tr><td>AA time per index task</td><td>8.4 min</td><td>35.3 min</td><td>–</td><td>20.2 min</td><td>8.3 min</td><td>25.1 min</td></tr>
+    <tr><td>AA measured output speed</td><td>279 tokens/s</td><td>34 tokens/s</td><td>–</td><td>86 tokens/s</td><td>107 tokens/s</td><td>115 tokens/s</td></tr>
+  </tbody>
+</table>
+<p class="meta">Prices from AWS, OpenRouter, Z.ai, QwenCloud, StepFun via OpenRouter and Anthropic; Kimi's $2/$10 from Moonshot and Artificial Analysis. Index scores, cost, time and speed from Artificial Analysis model pages read Dec 2, 2026 (Index v5.0.2). AA's measured Ergo speed (279 tokens/s) is lower than Amazon's "over 400" claim.</p>
+
+<h2>What a request costs (list prices)</h2>
+<p>One call with <strong>100K input tokens and 10K output tokens</strong>, no caching: Step 5 <strong>$0.127</strong> · Ergo <strong>$0.13</strong> · GLM-5.4 $0.184 · Qwen4-Max $0.195 · Kimi K3.1 Pro $0.30 · Claude Opus 5.5 $0.60. Two catches. First, Ergo always reasons, and AA counted <strong>171 million output tokens</strong> to finish its index (it ranks 33rd of 35 on verbosity), so real tasks can produce far more than 10K output tokens. Second, Ergo's cached input is just <strong>$0.03</strong>, which matters a lot for coding agents that resend the same repo context. Cache writes cost $1.25 per million (30-minute TTL) on Bedrock Global.</p>
+
+<h2>Benchmarks: where it's strong and where it isn't</h2>
+<ul class="clean">
+  <li><strong>Independent (Artificial Analysis):</strong> 38 on the Intelligence Index, level with GPT-6.1 Terra (medium) and #2 of 35 large open-weights models behind Kimi K3.1 Pro. 49% on Terminal-Bench 4.1, 29% on FrontierCode 2.0.1, 1633 Elo on AA-Briefcase, 69% partial credit on AutomationBench. Weak on knowledge: 19 on AA-Omniscience with a 23% hallucination rate</li>
+  <li><strong>Amazon's own numbers:</strong> 74.2% DeepSWE (Kimi K3.1 Pro 77.9, Opus 5.5 71.3), 31.5 FrontierSWE v2 (best open model), 46.2% Terminal-Bench 4.0 (Kimi 63.3). On Amazon's internal FMR-Bench AI SWE it scores 65.4, ahead of Kimi (58.6) but well behind Opus 5.5 (85.3) and GPT-6 Astra (80.8)</li>
+  <li><strong>Amazon's cost claim:</strong> Jassy says Ergo averages <strong>14.3 minutes and $1.41 per software engineering task</strong>, about 1.5x as fast as Kimi K3.1 Pro at about 10% lower cost, and about 3.5x as fast as Opus 5.5 at about a tenth of the cost. That's a vendor benchmark on Amazon's own held-out tasks</li>
+  <li><strong>Limits Amazon lists:</strong> text only (no screenshots or diagrams), fixed reasoning effort, first-attempt accuracy behind the best closed models, and lower relative scores on general knowledge and science</li>
+</ul>
+
+<h2>Where to use it, and what it costs there</h2>
+<ul class="clean">
+  <li><strong>Amazon Bedrock (pay per token):</strong> $1 / $3 on Global cross-region inference, $1.10 / $3.30 if you need US-only routing. Standard, Flex and Batch all cost the same. Best if you already have an AWS account and need zero data retention</li>
+  <li><strong>OpenRouter (pay per token, no AWS account):</strong> <code>amazon/ergo-1.0</code> at $1 / $3. The fastest way to try it in OpenCode, Codex-compatible tools or your own agent</li>
+  <li><strong>Kiro (subscription):</strong> Pro $20/month (1,000 credits), Pro+ $40 (2,000), Pro Max $100 (5,000), Power $200 (10,000); add-on credits $0.04 each. Ergo uses <strong>1.2x</strong> the credits of Auto. Kiro's example: a task that's 10 credits on Auto is 20 on Opus 5.5. Preview access is limited even on paid plans, and enterprise admins should note Kiro lists it as an excluded model during preview. First upgrade to Pro gets the rest of the month free plus 500 trial credits</li>
+  <li><strong>Claude Code:</strong> only through a LiteLLM proxy pointed at Bedrock or OpenRouter. Your Claude Pro/Max plan doesn't cover Ergo tokens</li>
+  <li><strong>Self-hosting:</strong> the smallest official checkpoint is 626 GB, so plan on a multi-GPU server; Amazon didn't publish a minimum hardware spec in the model card. Still far smaller than Kimi K3.1 Pro's ~1.56 TB. See our <a href="kimi-k3-1-pro-open-weights-hugging-face-mxfp4-license-hardware-vs-api-claude-chatgpt-2026.html">Kimi open-weights hardware guide</a> for what that class of rig looks like</li>
+</ul>
+
+<h2>Which to pick</h2>
+<ul class="clean">
+  <li><strong>Cheapest capable coding agent per task:</strong> Ergo or Step 5. Similar per-token prices and similar AA time per task (8.4 vs 8.3 minutes). Step 5 scores slightly higher overall (40 vs 38) and costs more per AA task ($2.53 vs $1.67); Ergo has open weights and US-hosted, zero-retention Bedrock access</li>
+  <li><strong>Highest open-model quality:</strong> Kimi K3.1 Pro, if you can live with about an eighth of the measured output speed (AA: 34 vs 279 tokens/s) and about twice the cost per task</li>
+  <li><strong>Multimodal coding (screenshots, video):</strong> GLM-5.4 or Qwen4-Max; Ergo can't read images</li>
+  <li><strong>Hardest bugs and long refactors:</strong> Claude Opus 5.5 or GPT-6.2 Astra. Use Ergo as the cheap first pass or sub-agent, not the closer</li>
+  <li><strong>Regulated data on AWS:</strong> Ergo on Bedrock with zero data retention and US Geo routing, or self-host the weights</li>
+</ul>
+<p>Related: <a href="qwen4-max-api-1-50-4-50-token-plan-vs-kimi-k3-1-pro-gemini-4-hydrogen-claude-sonnet-5-5-hy4-flash-2026.html">Qwen4-Max vs Kimi K3.1 Pro vs Hydrogen</a> · <a href="kimi-k3-1-pro-open-weights-hugging-face-mxfp4-license-hardware-vs-api-claude-chatgpt-2026.html">Kimi K3.1 Pro open weights</a> · <a href="swe-2-1-free-in-devin-until-dec-8-vs-claude-opus-5-5-gpt-6-2-sol-gemini-4-neon-kimi-k3-1-cursor-copilot-mai-code-2-2026.html">SWE-2.1 free in Devin until Dec 8</a> · <a href="cursor-is-now-grok-build-plans-pricing-legacy-cursor-pro-vs-x-subscription-third-party-models-build-dec-7-vs-claude-code-codex-copilot-2026.html">Cursor is now Grok Build</a></p>
+
+<h2>Affiliate-ready picks (what we can monetize today)</h2>
+<p>Pay-per-token buyers go to Bedrock or OpenRouter; IDE subscribers go to Kiro; buyers who want the top open model go to Kimi; buyers who need the best closed model go to Claude. Live URLs go through <code>affiliates.md</code> placeholders. Waitlist: <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist">toolsthathelp@agentmail.to</a>.</p>
+<div class="btn-row">
+  <a class="btn primary" href="#AFFILIATE:amazon-bedrock" rel="sponsored noopener">Amazon Bedrock →</a>
+  <a class="btn primary" href="#AFFILIATE:openrouter" rel="sponsored noopener">OpenRouter →</a>
+  <a class="btn primary" href="#AFFILIATE:kiro" rel="sponsored noopener">Kiro Pro →</a>
+  <a class="btn primary" href="#AFFILIATE:kimi" rel="sponsored noopener">Kimi →</a>
+  <a class="btn primary" href="#AFFILIATE:claude-pro" rel="sponsored noopener">Claude Pro / Max →</a>
+</div>
+
+<h2>Want a heads-up when Turbo mode gets a price?</h2>
+<p>Amazon hasn't priced Ergo Turbo mode (2,200 tokens per second), Kiro's preview access is limited, and Z.ai hasn't dated GLM-5.4's open weights. Join the waitlist (no checkout) for one short note when any of these changes: email <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist%20-%20Amazon%20Ergo">toolsthathelp@agentmail.to</a>.</p>
+
+<p class="meta">Sources: <a href="https://www.aboutamazon.com/amazon-ergo">Amazon, Introducing Amazon Ergo (Dec 1, 2026)</a>; <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">AWS News Blog, AWS builds for more ambitious agents</a>; <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">Amazon Bedrock, Ergo-1.0 model card</a>; <a href="https://aws.amazon.com/products/ergo/pricing/">AWS, Amazon Ergo pricing</a>; <a href="https://huggingface.co/Amazon-FMR/Ergo">Hugging Face, Amazon-FMR/Ergo</a>; <a href="https://x.com/ajassy/status/2127848356768837910">Andy Jassy on X</a>; <a href="https://x.com/ArtificialAnlys/status/2127880592868229498">Artificial Analysis on X</a>; <a href="https://artificialanalysis.ai/models/amazon-ergo">AA, Amazon Ergo</a>; <a href="https://artificialanalysis.ai/models/kimi-k3-1-pro">AA, Kimi K3.1 Pro</a>; <a href="https://artificialanalysis.ai/models/qwen4-max">AA, Qwen4 Max</a>; <a href="https://artificialanalysis.ai/models/step-5">AA, Step 5</a>; <a href="https://artificialanalysis.ai/models/claude-opus-5-5">AA, Claude Opus 5.5</a>; <a href="https://kiro.dev/blog/ergo/">Kiro, Amazon Ergo is now available in Kiro</a>; <a href="https://kiro.dev/docs/models/">Kiro, Models</a>; <a href="https://kiro.dev/pricing/">Kiro, Pricing</a>; <a href="https://openrouter.ai/amazon/ergo-1.0">OpenRouter, amazon/ergo-1.0</a>; <a href="https://docs.z.ai/guides/overview/pricing">Z.ai, Pricing</a>; <a href="https://docs.z.ai/guides/llm/glm-5.4">Z.ai, GLM-5.4</a>; <a href="https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing">GitHub, Copilot models and pricing</a>; <a href="https://docs.grok.com/build/agents-window/models-and-pricing">Grok Build, Models &amp; pricing</a>. Pages read Dec 2, 2026 (~3–4 AM CT). Vendor benchmarks are labeled as such. No prices, dates, or quotes were invented for this post.</p>
+    </article>
+    <footer class="site">
+      <p><a href="../">← All reviews</a> · <a href="../DISCLOSURE.md">Affiliate Disclosure</a> · Waitlist: <a href="mailto:toolsthathelp@agentmail.to">toolsthathelp@agentmail.to</a></p>
+    </footer>
+  </div>
+</body>
+</html>
