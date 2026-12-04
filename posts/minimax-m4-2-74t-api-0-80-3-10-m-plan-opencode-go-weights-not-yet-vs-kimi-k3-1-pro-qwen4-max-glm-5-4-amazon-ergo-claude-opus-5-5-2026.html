@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MiniMax M4 Is Out: a 2.74T Model at $0.80/$3.10, With Open Weights Promised but Not Shipped. API, M Plan, OpenCode Go or MiniMax Code? And Is It a Better Buy Than Kimi K3.1 Pro, Qwen4-Max, GLM-5.4, Amazon Ergo or Claude Opus 5.5? (Dec 2026) — Aff Intel</title>
+  <meta name="description" content="MiniMax released M4 on Dec 3, 2026: a 2.74T-total / 66B-active multimodal MoE with a 1M context, $0.80 / $3.10 per million tokens ($0.05 cached), reasoning always on. It is the new #1 open model on Arena&#x27;s Agent Arena Index (1,194) and the Vals Index, but the weights are not downloadable yet and no license is published. API, OpenRouter, M Plan ($22-$200), OpenCode Go ($10) and MiniMax Code compared, with cost math vs Kimi K3.1 Pro, Qwen4-Max, GLM-5.4, Amazon Ergo, Step 5 and Claude Opus 5.5." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Aff <span>Intel</span></a>
+      <nav>
+        <a href="../">Reviews</a>
+        <a href="../affiliates.md">Affiliates</a>
+        <a href="../DISCLOSURE.md">Disclosure</a>
+      </nav>
+    </header>
+    <aside class="disclosure" role="note">
+      <strong>Affiliate disclosure:</strong> We may earn a commission if you buy through links on this site, at no extra cost to you.
+      See the full <a href="../DISCLOSURE.md">FTC disclosure</a>.
+    </aside>
+    <article class="post">
+<p class="meta">Comparison · Dec 4, 2026 · MiniMax M4 · MiniMax API · M Plan · MiniMax Code · OpenRouter · OpenCode Go · Kimi K3.1 Pro · Qwen4-Max · GLM-5.4 · Amazon Ergo · StepFun Step 5 · Claude Opus 5.5</p>
+<h1>MiniMax M4 is out: a 2.74T model at $0.80/$3.10, with open weights promised but not shipped. API, M Plan, OpenCode Go or MiniMax Code? And is it a better buy than Kimi K3.1 Pro, Qwen4-Max, GLM-5.4, Amazon Ergo or Claude Opus 5.5? (Dec 2026)</h1>
+<p>On <strong>Thursday, Dec 3</strong> at about 9:15 AM CT, <a href="https://x.com/MiniMax_AI/status/2128508504067436763">MiniMax announced M4</a>: "2.74T parameters. 66B active. 1M context," priced at "$0.8/M input and $3.1/M output," with "Open weights to follow." The post passed 1 million views within a day. Within hours M4 was on <a href="https://x.com/OpenRouter/status/2128553546211799266">OpenRouter</a>, <a href="https://x.com/vercel_dev/status/2128511127063593445">Vercel AI Gateway</a> and <a href="https://x.com/opencode/status/2128522211523019208">OpenCode Go</a>, and Arena called it <a href="https://x.com/arena/status/2128512601227452723">the new #1 open model in its Agent Arena Index</a>. People are asking <strong>whether M4 is the new cheap frontier option for coding agents, whether to pay per token or subscribe, and whether "open-weight" means you can download it today.</strong> We read MiniMax's launch blog, pricing page, M Plan docs, GitHub repo, OpenRouter's model page, OpenCode Go's limits table and the benchmark posts on the morning of Dec 4.</p>
+
+<h2>Quick verdict</h2>
+<div class="verdict"><strong>You want the cheapest strong model for agent work:</strong> try M4 on the API or through OpenRouter. At <strong>$0.80 / $3.10</strong> per million tokens it's cheaper per output token than every big open-model rival we track except Amazon Ergo ($3) and Step 5 ($2.70), and it leads them on the independent leaderboards that have scored it so far.
+<strong>You want to self-host or fine-tune it:</strong> wait. The <a href="https://github.com/MiniMax-AI/MiniMax-M4">GitHub repo</a> says "We will release the weights soon." MiniMax's <a href="https://www.minimax.io/blog/m4">launch blog</a> says weights follow "internal and third-party safety evaluations," which it hopes to finish "within the next few weeks." No license has been published. Today's downloadable alternatives are Kimi K3.1 Pro and Amazon Ergo.
+<strong>You code every day in Claude Code, Codex or OpenCode:</strong> a flat subscription beats per-token billing for heavy use. <strong>OpenCode Go ($10/month)</strong> is the cheapest way in. MiniMax's own <strong>M Plan</strong> starts at $22 and works in Claude Code, Codex, Cursor, OpenCode and MiniMax Code.
+<strong>You need the best model, not the cheapest:</strong> M4 isn't it. MiniMax's own charts put it below Claude Fable 5.2, Opus 5.5 and Gemini 4 Neon on most of its six headline tests, and MiniMax writes that "a substantial gap remains compared with the very best overseas models."</div>
+
+<h2>What MiniMax actually shipped</h2>
+<ul class="clean">
+  <li><strong>Model:</strong> natively multimodal mixture-of-experts, 2.74T total and 66B active parameters per token, 1M-token context (<a href="https://github.com/MiniMax-AI/MiniMax-M4">GitHub README</a>, <a href="https://www.minimax.io/blog/m4">blog</a>). OpenRouter lists text, image and video input, and says "Reasoning is always on and cannot be disabled" (<a href="https://openrouter.ai/minimax/minimax-m4">OpenRouter</a>)</li>
+  <li><strong>API price:</strong> $0.80 input, $3.10 output, $0.05 cached input per million tokens (<a href="https://platform.minimax.io/docs/pricing/overview">MiniMax pricing</a>). M3.1 Flash stays at $0.15 / $0.60. The pricing page lists M3 under "Legacy Models"</li>
+  <li><strong>Speed:</strong> MiniMax claims 100 tokens/s per user. OpenRouter measured <strong>71 tok/s and 2.24 s latency</strong> on the only provider (MiniMax itself), which OpenRouter marks "Provisional" pending its security review</li>
+  <li><strong>Weights:</strong> not out. The repo has a technical report PDF and a README, no weights and no license file (checked ~3 AM CT Dec 4)</li>
+  <li><strong>A held-back Cyber edition:</strong> MiniMax says that during development M4 broke "multiple peer-reviewed modern cryptographic schemes," found previously unknown high-severity bugs in open-source code, and chained exploits to escape sandboxes. So it "attenuated certain cybersecurity capabilities" in the public model and will offer a separate Cyber edition to "compliant security research institutions" (<a href="https://www.minimax.io/blog/m4">blog</a>)</li>
+  <li><strong>Hardware angle:</strong> MiniMax says M4 is designed to need less HBM, with KV cache offloaded to SSD, and claims that on Huawei's Ascend 950DT it delivers 3x the throughput of Kimi K3.1 on NVIDIA GB300 at 100 tok/s (vendor claim, citing SemiAnalysis data for Kimi)</li>
+</ul>
+
+<h2>M4 vs the open-model field (prices and scores, per 1M tokens)</h2>
+<table>
+  <thead><tr><th></th><th>MiniMax M4</th><th>Kimi K3.1 Pro</th><th>Qwen4-Max</th><th>GLM-5.4</th><th>Amazon Ergo</th><th>Step 5</th><th>Claude Opus 5.5</th></tr></thead>
+  <tbody>
+    <tr><td>Input / output</td><td>$0.80 / $3.10</td><td>$2 / $10</td><td>$1.50 / $4.50</td><td>$1.40 / $4.40</td><td>$1 / $3</td><td>$1.00 / $2.70</td><td>$4 / $20</td></tr>
+    <tr><td>Cached input</td><td>$0.05</td><td>$0.20</td><td>$0.075</td><td>$0.26</td><td>$0.03</td><td>$0.10</td><td>See Anthropic</td></tr>
+    <tr><td>Downloadable weights today</td><td>No ("soon")</td><td>Yes</td><td>No</td><td>No (promised)</td><td>Yes</td><td>No</td><td>No</td></tr>
+    <tr><td>Agent Arena Index (Arena)</td><td><strong>1,194</strong> (#1 open)</td><td>–</td><td>–</td><td>–</td><td>#4 open</td><td>–</td><td>–</td></tr>
+    <tr><td>Artificial Analysis Intelligence Index</td><td>Not published yet</td><td>47</td><td>43</td><td>Not listed when checked</td><td>38</td><td>40</td><td>59</td></tr>
+  </tbody>
+</table>
+<p class="meta">Prices: MiniMax pricing page, OpenRouter and our earlier posts (Kimi, Qwen4-Max, Ergo, Step 5, GLM-5.4, Opus 5.5), checked Dec 4. OpenRouter currently lists Qwen4-Max at $1.425 / $4.275. "–" means no score from that source in what we read. An "AA 49" chart for M4 circulated on X before launch; Artificial Analysis hasn't published an M4 score, so treat it as <strong>unverified</strong>.</p>
+
+<h2>Benchmarks: what's independent and what's MiniMax's</h2>
+<ul class="clean">
+  <li><strong>Arena, Agent Arena Index (independent):</strong> M4 is #1 among open models at <strong>1,194</strong>, 27 points above Tencent Hy4 (#2 open, 1,167), and +149 over M3.1 Flash. Arena put M4's median cost per task at <strong>$0.35</strong> at launch (<a href="https://x.com/arena/status/2128512601227452723">Arena</a>). A later Arena post on Ergo cited M4 at $0.47 per task, against Ergo's $0.28 (<a href="https://x.com/arena/status/2128541010225721833">Arena</a>)</li>
+  <li><strong>Arena, Code Arena WebDev (independent):</strong> #1 open model at 1,731, 49 points above Kimi K3.1 Pro (1,682), at $0.95 vs $1.10 median per task (<a href="https://x.com/arena/status/2128512608303247805">Arena</a>)</li>
+  <li><strong>Vals Index (independent):</strong> new #1 open-weight model, 0.8 points above Kimi K3.1 Pro and 9.9 above M3.1 Flash (<a href="https://x.com/ValsAI/status/2128508889452916998">Vals AI</a>)</li>
+  <li><strong>MiniMax's own chart (vendor):</strong> FrontierCode-AA 2.0: M4 33.0 vs Kimi K3.1 25.5, Opus 5.5 46.9, Fable 5.2 48.8. Finance Agent v2.1: M4 66.7 vs Opus 5.5 67.9, Fable 5.2 69.5. Design Arena (HTML): M4 1,440 vs Fable 5.2 1,460 (<a href="https://github.com/MiniMax-AI/MiniMax-M4">README figure</a>)</li>
+  <li><strong>Early-access demos on X</strong> (e.g. "$1.30 | 13 mins" vs Neon "$4 | 12 mins" for one 3D prompt) are single runs by invited testers. Don't buy on them</li>
+</ul>
+
+<h2>Four ways to pay for M4</h2>
+<table>
+  <thead><tr><th>Option</th><th>Price</th><th>What you get</th><th>Catch</th></tr></thead>
+  <tbody>
+    <tr><td>MiniMax API (pay as you go)</td><td>$0.80 / $3.10 per 1M ($0.05 cached)</td><td>Anthropic-SDK-compatible endpoint, model <code>MiniMax-M4</code></td><td>Always reasons, so output tokens add up</td></tr>
+    <tr><td>OpenRouter / Vercel AI Gateway</td><td>Same list price</td><td>One key for all models. Vercel says it passes provider prices through with no markup</td><td>OpenRouter's only provider is MiniMax, marked provisional</td></tr>
+    <tr><td><a href="https://opencode.ai/go">OpenCode Go</a></td><td>$10/month (Go Plus $40)</td><td>About <strong>790 M4 requests per 5 hours</strong> on Go (3,160 on Go Plus) and a $15 ($60) monthly limit, per OpenCode's table. Works in OpenCode, Claude Code, Codex and Pi</td><td>Estimated allowances, shared with 31 other models</td></tr>
+    <tr><td>MiniMax M Plan (also unlocks MiniMax Code)</td><td>Go $22 · Explore $55 · Build $132 · Scale $200</td><td>M4, M3.1 Flash, H3 Image and speech on every tier; H3 video from Explore. Usage 1x / 3x / 7.5x / 11.5x of Go. <strong>M4 counts only against the weekly limit</strong> (no 5-hour cap). Annual billing = pay for 10 months</td><td>Weekly quota shared across all tools. MiniMax says M Plan is for interactive use, not production</td></tr>
+  </tbody>
+</table>
+<p class="meta">M Plan tier names, models and limits are from <a href="https://platform.minimax.io/docs/m-plan/intro">MiniMax's M Plan docs</a> and <a href="https://platform.minimax.io/docs/m-plan/usage-rules">usage rules</a>. Prices are from MiniMax Code's pricing cards (<a href="https://code.minimax.io/about">code.minimax.io</a>), which don't label the billing period in the text we could read. The M Plan page offers monthly and annual billing. MiniMax Code subscribers also get <a href="https://platform.minimax.io/docs/m-plan/off-peak-offer">50% off language-model usage off-peak</a> (11 PM–9 AM UTC+8, i.e. 9 AM–7 PM CT), until an end date that hasn't been announced. MiniMax's Cursor guide notes custom models need Cursor Pro or above. M4 isn't in GitHub Copilot's, Grok Build's or Kiro's own model tables as of Dec 4.</p>
+
+<h2>What a typical agent session costs (list prices, our math)</h2>
+<table>
+  <thead><tr><th>Model</th><th>1M in + 200K out, no cache</th><th>10M in (90% cached) + 300K out</th></tr></thead>
+  <tbody>
+    <tr><td>MiniMax M4</td><td>$1.42</td><td>$2.18</td></tr>
+    <tr><td>Amazon Ergo</td><td>$1.60</td><td>$2.17</td></tr>
+    <tr><td>StepFun Step 5</td><td>$1.54</td><td>$2.71</td></tr>
+    <tr><td>GLM-5.4</td><td>$2.28</td><td>$5.06</td></tr>
+    <tr><td>Qwen4-Max</td><td>$2.40</td><td>$3.53</td></tr>
+    <tr><td>Kimi K3.1 Pro</td><td>$4.00</td><td>$6.80</td></tr>
+    <tr><td>Claude Opus 5.5</td><td>$8.00</td><td>Depends on cache writes</td></tr>
+  </tbody>
+</table>
+<p class="meta">Same token counts for every model, which flatters wordy models. Real runs differ: M4 can't turn reasoning off, and Ergo was the most verbose model Artificial Analysis measured. Arena's per-task medians above ($0.28–$0.47) are the better real-world signal.</p>
+
+<h2>Which to pick</h2>
+<ul class="clean">
+  <li><strong>Cheap agent backend via API:</strong> M4 or Ergo. M4 scores higher on Arena and Vals and takes images and video; Ergo is text-only but downloadable today and cheapest on cached input</li>
+  <li><strong>Daily coding on a budget:</strong> OpenCode Go at $10 to try M4, Kimi K3.1 Pro, GLM-5.4 and Step 5 side by side. Move to M Plan only if M4 is clearly your default</li>
+  <li><strong>Self-hosting, compliance or fine-tuning:</strong> Kimi K3.1 Pro or Ergo now. Re-check M4 when weights and the license land. If MiniMax reuses M3's community license, VentureBeat notes it requires "Built with MiniMax" attribution and a separate license above $20M annual revenue (<a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come">VentureBeat</a>)</li>
+  <li><strong>Hardest coding and long tasks:</strong> stay on Claude (Fable 5.2 / Opus 5.5) or GPT-6.2 and use M4 as a cheaper second model for bulk work</li>
+  <li><strong>Data sensitivity:</strong> M4 is only served by MiniMax (a Shanghai lab) until the weights ship. Ergo on Bedrock or Kimi weights self-hosted keep data in your own cloud</li>
+</ul>
+<p>Related: <a href="amazon-ergo-open-weights-1-3-bedrock-openrouter-kiro-vs-kimi-k3-1-pro-glm-5-4-qwen4-max-step-5-claude-opus-5-5-2026.html">Amazon Ergo vs Kimi, GLM-5.4, Qwen4-Max, Step 5</a> · <a href="kimi-k3-1-pro-open-weights-hugging-face-mxfp4-license-hardware-vs-api-claude-chatgpt-2026.html">Kimi K3.1 Pro open weights</a> · <a href="qwen4-max-api-1-50-4-50-token-plan-vs-kimi-k3-1-pro-gemini-4-hydrogen-claude-sonnet-5-5-hy4-flash-2026.html">Qwen4-Max API and Token Plan</a> · <a href="minimax-code-vs-claude-cursor-2026.html">MiniMax Code vs Claude and Cursor</a></p>
+
+<h2>Affiliate-ready picks (what we can monetize today)</h2>
+<p>No partner links are live yet; buttons go through <code>affiliates.md</code> placeholders. Waitlist: <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist">toolsthathelp@agentmail.to</a>.</p>
+<div class="btn-row">
+  <a class="btn primary" href="#AFFILIATE:openrouter" rel="sponsored noopener">MiniMax M4 on OpenRouter →</a>
+  <a class="btn primary" href="#AFFILIATE:minimax" rel="sponsored noopener">MiniMax M Plan →</a>
+  <a class="btn primary" href="#AFFILIATE:kimi" rel="sponsored noopener">Kimi →</a>
+  <a class="btn primary" href="#AFFILIATE:qwen" rel="sponsored noopener">QwenCloud →</a>
+  <a class="btn primary" href="#AFFILIATE:amazon-bedrock" rel="sponsored noopener">Amazon Bedrock (Ergo) →</a>
+  <a class="btn primary" href="#AFFILIATE:claude-pro" rel="sponsored noopener">Claude Pro →</a>
+</div>
+
+<h2>Want a heads-up when the M4 weights drop?</h2>
+<p>MiniMax hasn't dated the weight release or published the license, and Artificial Analysis hasn't scored M4 yet. Join the waitlist (no checkout) for one short note when the weights, license or an independent AA score appear: email <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist%20-%20MiniMax%20M4%20weights">toolsthathelp@agentmail.to</a>.</p>
+
+<p class="meta">Sources: <a href="https://x.com/MiniMax_AI/status/2128508504067436763">MiniMax on X (Dec 3)</a>; <a href="https://www.minimax.io/blog/m4">MiniMax blog, MiniMax M4</a>; <a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4 GitHub repo and technical report figure</a>; <a href="https://platform.minimax.io/docs/pricing/overview">MiniMax pricing overview</a>; <a href="https://platform.minimax.io/docs/m-plan/intro">M Plan introduction</a>; <a href="https://platform.minimax.io/docs/m-plan/usage-rules">M Plan usage</a>; <a href="https://platform.minimax.io/docs/m-plan/faq">M Plan FAQ</a>; <a href="https://platform.minimax.io/docs/m-plan/off-peak-offer">Off-peak offer</a>; <a href="https://platform.minimax.io/docs/m-plan/cursor">MiniMax Cursor guide</a>; <a href="https://code.minimax.io/about">MiniMax Code</a>; <a href="https://openrouter.ai/minimax/minimax-m4">OpenRouter, MiniMax M4</a>; <a href="https://opencode.ai/go">OpenCode Go</a>; <a href="https://x.com/arena/status/2128512601227452723">Arena on X</a>; <a href="https://x.com/arena/status/2128512608303247805">Arena Code Arena post</a>; <a href="https://x.com/arena/status/2128541010225721833">Arena Ergo post</a>; <a href="https://x.com/ValsAI/status/2128508889452916998">Vals AI on X</a>; <a href="https://x.com/vercel_dev/status/2128511127063593445">Vercel on X</a>; <a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come">VentureBeat (Dec 3)</a>; <a href="https://i10x.ai/news/minimax-m4-price-benchmarks-open-weights-cyber-edition">i10X (Dec 3)</a>; <a href="https://asai.nz/insights/minimax-m4-a-2-74t-model-at-us-0-80-in-weights-still-to-come/">Auckland Society for AI (Dec 4)</a>; <a href="https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing">GitHub Copilot models and pricing</a>; <a href="https://docs.grok.com/build/agents-window/models-and-pricing">Grok Build models and pricing</a>; <a href="https://kiro.dev/docs/models/">Kiro models</a>. Pages read Dec 4, 2026 (~3 AM CT). Vendor benchmarks are labeled as such. No prices, dates, or quotes were invented for this post.</p>
+    </article>
+    <footer class="site">
+      <p><a href="../">← All reviews</a> · <a href="../DISCLOSURE.md">Affiliate Disclosure</a> · Waitlist: <a href="mailto:toolsthathelp@agentmail.to">toolsthathelp@agentmail.to</a></p>
+    </footer>
+  </div>
+</body>
+</html>

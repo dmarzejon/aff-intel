@@ -350,4 +350,10 @@
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
+  <url>
+    <loc>https://dmarzejon.github.io/aff-intel/posts/minimax-m4-2-74t-api-0-80-3-10-m-plan-opencode-go-weights-not-yet-vs-kimi-k3-1-pro-qwen4-max-glm-5-4-amazon-ergo-claude-opus-5-5-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>

@@ -33,6 +33,7 @@
 | `fathom` | Fathom | `#AFFILIATE:fathom` | _pending_ | Fathom Team / Business (AI meeting notes) — partner link TBD |
 | `amazon-bedrock` | Amazon Bedrock | `#AFFILIATE:amazon-bedrock` | _pending_ | AWS pay-per-token model API (Amazon Ergo $1/$3, Claude, OpenAI Daybreak models) — partner link TBD |
 | `kiro` | Kiro (AWS) | `#AFFILIATE:kiro` | _pending_ | Kiro Pro $20 / Pro+ $40 / Pro Max $100 / Power $200 credit plans (Amazon Ergo preview at 1.2x credits) — partner link TBD |
+| `minimax` | MiniMax (M Plan / API) | `#AFFILIATE:minimax` | _pending_ | MiniMax M Plan Go/Explore/Build/Scale ($22/$55/$132/$200; also unlocks MiniMax Code) and pay-as-you-go API (MiniMax M4 $0.80/$3.10) — partner link TBD |
 
 ## Placeholder convention
 
@@ -75,3 +76,4 @@ Affiliate Bot should rewrite `href="#AFFILIATE:<slug>"` → live URL and optiona
 | fathom | https://www.fathom.ai/ |
 | amazon-bedrock | https://aws.amazon.com/bedrock/ |
 | kiro | https://kiro.dev/pricing/ |
+| minimax | https://www.minimax.io/m-plan |
