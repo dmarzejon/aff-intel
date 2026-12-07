@@ -356,4 +356,10 @@
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
+  <url>
+    <loc>https://dmarzejon.github.io/aff-intel/posts/post-quantum-migration-nsa-advisory-chrome-p-256-march-15-2027-grok-build-1000-credit-vs-devin-security-claude-code-codex-copilot-codeql-2026.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>

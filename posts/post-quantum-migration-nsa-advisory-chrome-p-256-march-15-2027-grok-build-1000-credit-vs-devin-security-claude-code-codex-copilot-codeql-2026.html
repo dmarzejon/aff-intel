@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The NSA Says Move to Post-Quantum Crypto Now, and Chrome Blocks P-256 CA Chains From March 15, 2027. Which AI Agent Should Run Your Audit: Grok Build's $1,000-Credit PQC Project, Devin Security, Claude Code, Codex or Copilot + CodeQL? (Dec 2026) — Aff Intel</title>
+  <meta name="description" content="On Dec 2, 2026 the NSA told organizations to speed up the move to post-quantum cryptography, citing weaknesses that frontier AI labs found. Chrome will block TLS chains with a P-256 CA key from March 15, 2027, and OpenAI and Anthropic confirmed on Dec 5 that their unreleased models found the flaws. What changed, who needs to act, and which AI coding agent to use for the audit: Grok Build&#x27;s Post-Quantum Upgrade Project ($1,000 credit for paid Teams/Enterprise), Devin Security&#x27;s PQC threat scan, Claude Code, Codex or GitHub Copilot with CodeQL." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Aff <span>Intel</span></a>
+      <nav>
+        <a href="../">Reviews</a>
+        <a href="../affiliates.md">Affiliates</a>
+        <a href="../DISCLOSURE.md">Disclosure</a>
+      </nav>
+    </header>
+    <aside class="disclosure" role="note">
+      <strong>Affiliate disclosure:</strong> We may earn a commission if you buy through links on this site, at no extra cost to you.
+      See the full <a href="../DISCLOSURE.md">FTC disclosure</a>.
+    </aside>
+    <article class="post">
+<p class="meta">Guide · Dec 7, 2026 · Post-quantum cryptography · NSA advisory · Chrome P-256 · Grok Build · Devin Security · Claude Code · Codex · GitHub Copilot · CodeQL · Cloudflare · Let's Encrypt</p>
+<h1>The NSA says move to post-quantum crypto now, and Chrome blocks P-256 CA chains from March 15, 2027. Which AI agent should run your audit: Grok Build's $1,000-credit PQC project, Devin Security, Claude Code, Codex or Copilot + CodeQL? (Dec 2026)</h1>
+<p>Last week the internet's crypto story went mainstream. On <strong>Wednesday, Dec 2</strong>, the NSA told owners of national security systems to "immediately accelerate" the move to post-quantum cryptography (PQC). A joint statement from the White House cyber office, NSA and CISA said "American SI companies have disclosed discoveries that impact the security of some cryptography currently in use" (<a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">CISA</a>). That evening Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle <a href="https://x.com/AnthropicAI/status/2128328091781226844">said they back the guidance</a> (Anthropic's copy of the post has passed 50 million views). On Dec 3 <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Chrome set a date</a> to stop trusting P-256 certificate authorities. On Dec 4 <a href="https://grok.com/news/post-quantum-migration-with-grok-build">Grok Build offered $1,000 in credits</a> to teams that let its agents run the migration. And on <strong>Friday, Dec 5</strong>, <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI and Anthropic confirmed</a> that researchers at both labs, "while testing unreleased models," separately found the weaknesses.</p>
+<p>People are asking three things: <strong>is my stuff broken, do I need to do anything, and can an AI agent do the boring part for me?</strong> We read the advisory, the agency and company statements, Chrome's root-program notice, and the Grok Build, Devin, Cloudflare and Let's Encrypt pages on the morning of Dec 7.</p>
+
+<h2>Quick verdict</h2>
+<div class="verdict"><strong>You're an individual:</strong> nothing changes this week. OpenAI and Anthropic say the flaws "aren't an immediate threat to the public," and Cognition's security chief Alex Stamos <a href="https://devin.ai/blog/preparing-for-the-cryptographic-future">says</a> the way people get hacked "is still the same as last week." His advice: use a password manager, use passkeys, and keep your browser and OS updated.
+<strong>You run a website:</strong> check your certificate chain before <strong>March 15, 2027</strong>. If any CA certificate in it uses an ECDSA P-256 key, Chrome will show a full-page warning. Normal Let's Encrypt chains are not affected; their roots and intermediates are RSA or P-384 (<a href="https://letsencrypt.org/certificates/">Let's Encrypt</a>).
+<strong>Your team pays for Grok Build Teams or Enterprise:</strong> start the Post-Quantum Upgrade Project before <strong>Jan 31, 2027</strong> to get the free $1,000 credit. It's the only AI-agent offer with real money attached that we found. It covers Grok models only, inside that project, for 30 days.
+<strong>You live in Claude Code, Codex or Copilot:</strong> you don't need a new tool. Run a <strong>read-only inventory</strong> first (what crypto you use, where), then fix things in small reviewed PRs. Never paste private keys into any agent.</div>
+
+<h2>What actually changed (and what didn't)</h2>
+<ul class="clean">
+  <li><strong>The flaws are real but not public.</strong> OpenAI and Anthropic: the weaknesses "are in the underlying mathematics and have always existed," they "do not affect NIST's post-quantum standards," and both labs are "not publishing our methods or exact discovery timelines." Both are moving their own systems to PQC in the first half of 2027 (<a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a>, <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI</a>, Dec 5)</li>
+  <li><strong>What the NSA flags:</strong> its advisory tells teams to find algorithms "not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography)" (<a href="https://www.aha.org/system/files/media/file/2026/12/national-security-agency-cybersecurity-advisory-immediate-actions-to-push-toward-post-quantum-december-2026.pdf">NSA advisory, "Immediate Actions to Push Toward Post-Quantum," as posted by the AHA</a>). That list includes the very common P-256 and Ed25519</li>
+  <li><strong>What still looks fine:</strong> Stamos's reading is that AES-256, RSA with keys of 3072 bits or more, and ECC P-384 remain safe to use (<a href="https://devin.ai/blog/preparing-for-the-cryptographic-future">Devin blog</a>). The agencies see no "immediate and widespread threat" (<a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">CISA</a>)</li>
+  <li><strong>Why act now anyway:</strong> "adversaries are already collecting encrypted information to decrypt once the capabilities become available" (NSA, via <a href="https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography">Security Magazine</a>). Traffic recorded today can be read later</li>
+  <li><strong>The NSA's six immediate actions:</strong> (1) inventory where cryptography is used, (2) move TLS to 1.3 with approved profiles, (3) stand up PQC certificate authorities and roots of trust, (4) replace certificates, PKI and code signing, (5) upgrade software and firmware to enable PQC, (6) triage what can't be upgraded and add detection for leftover weak crypto (<a href="https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography">Security Magazine summary</a>)</li>
+</ul>
+
+<h2>The hard deadline: Chrome and P-256 certificate authorities</h2>
+<p>From <strong>00:00 UTC on March 15, 2027</strong> (Chrome 164 and later), Chrome plans to block TLS certificates whose chain includes <strong>any CA certificate with an ECDSA P-256 key</strong>. That covers roots, intermediates and cross-signs, and it applies "regardless of when they were issued." Your own server's P-256 key (the leaf) is <strong>not</strong> affected "at this time." As of Dec 2, about 330 Chrome-trusted subordinate CAs and 3 roots used P-256. They are run by 8 CA owners and cover about 25% of unexpired TLS certificates, but Google says more than 99% of those certificates expire before March 15 anyway (<a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o">Chrome Root Program notice</a>, <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Google blog</a>).</p>
+<ul class="clean">
+  <li><strong>Watch Dec 15:</strong> Chrome warns that "a 90-day certificate issued from a P-256 CA on or after December 15, 2026 will still be valid on March 15, 2027, and will stop working in Chrome before it expires." Renewals after mid-December are the ones that bite</li>
+  <li><strong>Sites with HSTS</strong> can't be clicked through. Ars Technica notes such sites would be unreachable in Chrome after the cutoff if their certificates aren't replaced (<a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica</a>)</li>
+  <li><strong>Let's Encrypt users:</strong> its roots and intermediates are RSA or ECDSA P-384, so a normal Let's Encrypt chain is fine (<a href="https://letsencrypt.org/certificates/">Let's Encrypt chains page</a>). In the <a href="https://community.letsencrypt.org/t/google-plans-to-stop-trusting-ca-keys-using-ecdsa-p-256-in-chrome-on-march-15-2027/254345">Let's Encrypt forum</a>, a user reports the certbot team is working on a release that uses P-384 keys</li>
+  <li><strong>Behind Cloudflare or Vercel:</strong> Cloudflare moved its "fully post-quantum" target from 2029 to 2027 and says post-quantum certificates for proxied hostnames will be free (<a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare blog</a>). Vercel says customers need to do nothing: domains have had hybrid post-quantum TLS by default since Nov 7, 2025 (<a href="https://x.com/vercel/status/2128575914392813741">Vercel</a>)</li>
+</ul>
+
+<h2>AI agents for the migration: what each actually offers</h2>
+<table>
+  <thead><tr><th></th><th>Grok Build: Post-Quantum Upgrade Project</th><th>Devin Security: PQC threat listing</th><th>Claude Code / Codex (DIY)</th><th>GitHub Copilot + CodeQL</th></tr></thead>
+  <tbody>
+    <tr><td>What it is</td><td>Project template. A coordinator agent works through the advisory's six actions, builds a prioritized plan and opens upgrade PRs</td><td>A new "Threat" in Devin Security that scans code and infrastructure-as-code for crypto the NSA flagged</td><td>Your own prompts. Best as a read-only inventory first, then small fix PRs</td><td>Code scanning queries for broken or weak crypto, plus <em>experimental</em> CodeQL "quantum" inventory queries for Java and C++</td></tr>
+    <tr><td>Free money</td><td><strong>$1,000 one-time credit per org</strong>: paid Teams or Enterprise orgs active on Dec 2 that start the project by Jan 31, 2027. Grok model usage in that project only, expires after 30 days, then normal token billing</td><td>None announced</td><td>None announced</td><td>None announced</td></tr>
+    <tr><td>Plan needed</td><td>Grok Build Teams (Premium, Super or Ultra seats, priced like the individual plans: $30 / $100 / $200 per <a href="cursor-is-now-grok-build-plans-pricing-legacy-cursor-pro-vs-x-subscription-third-party-models-build-dec-7-vs-claude-code-codex-copilot-2026.html">our Grok Build plans guide</a>) or Enterprise</td><td>Devin account. Devin's pricing page lists Teams at a flat $80/month for up to 100 members, but doesn't price Devin Security separately</td><td>Whatever you already pay for</td><td>A GitHub plan with code scanning for your repos (check your plan)</td></tr>
+    <tr><td>Keeps you from sliding back</td><td>Yes. Security Review now flags PRs that weaken PQC (TLS/SSH/IPsec downgrades, removed hybrid key exchange)</td><td>Scans on demand</td><td>Only if you add a review rule</td><td>Yes, on every PR, for the queries you enable</td></tr>
+    <tr><td>Human help</td><td>Forward-deployed engineers for complex or regulated setups</td><td>Cognition is contacting its own enterprise customers about TLS 1.2 removal</td><td>No</td><td>No</td></tr>
+  </tbody>
+</table>
+<p class="meta">Grok Build terms from <a href="https://grok.com/news/post-quantum-migration-with-grok-build">grok.com (Dec 4)</a>; Devin from <a href="https://devin.ai/blog/preparing-for-the-cryptographic-future">Cognition's Dec 3 post</a>, <a href="https://x.com/cognition/status/2128637932521329075">its X post</a> and <a href="https://devin.ai/pricing">pricing page</a>; CodeQL from <a href="https://github.com/github/codeql/pull/19469">github/codeql PR #19469</a> and <a href="https://docs.github.com/en/code-security/reference/code-scanning/codeql/codeql-queries/c-cpp-built-in-queries">GitHub docs</a>. Grok's $1,000 is credit, not cash. We couldn't find Grok model prices inside the project template, so we can't say how many runs it covers.</p>
+
+<h2>Which one should you use?</h2>
+<ul class="clean">
+  <li><strong>Already on Grok Build Teams or Enterprise:</strong> start the project. The $1,000 costs you nothing and the 30-day clock only starts when you do, so start when your team can actually review the PRs. Two caveats: the credit only pays for Grok models, and the Teams seat itself isn't free</li>
+  <li><strong>Not on Grok Build:</strong> don't buy a Teams plan just for the credit. A read-only inventory in the agent you already use covers step 1. The NSA puts inventory first because every later step depends on it</li>
+  <li><strong>Already on Devin:</strong> run the PQC threat in Devin Security. It also checks infrastructure-as-code, where TLS and VPN settings tend to live</li>
+  <li><strong>Using GitHub code scanning:</strong> turn on code scanning for the weak-crypto queries, so new PRs can't bring back the algorithms you just removed</li>
+  <li><strong>Any agent:</strong> keep private keys, CA credentials and production TLS configs out of the agent's reach, and review every crypto change by hand. Changing crypto libraries breaks handshakes in ways tests often miss</li>
+</ul>
+
+<h2>Key dates</h2>
+<table>
+  <thead><tr><th>Date</th><th>What</th></tr></thead>
+  <tbody>
+    <tr><td>Dec 2, 2026</td><td>NSA advisory plus the ONCD/NSA/CISA joint statement; same day, the eight-company industry statement</td></tr>
+    <tr><td>Dec 3</td><td>Chrome announces the P-256 CA distrust; Cloudflare moves its full-PQC target to 2027</td></tr>
+    <tr><td>Dec 4</td><td>Grok Build Post-Quantum Upgrade Project and $1,000 credit offer</td></tr>
+    <tr><td>Dec 5</td><td>OpenAI and Anthropic joint statement: their unreleased models found the weaknesses</td></tr>
+    <tr><td>Dec 15</td><td>After this date, 90-day certificates from a P-256 CA will break in Chrome before they expire</td></tr>
+    <tr><td>Jan 31, 2027</td><td>Last day to start the Grok Build project and still get the credit</td></tr>
+    <tr><td>H1 2027</td><td>OpenAI and Anthropic finish moving their own systems</td></tr>
+    <tr><td>Mar 15, 2027</td><td>Chrome 164+ blocks chains with a P-256 CA key</td></tr>
+  </tbody>
+</table>
+
+<div class="btn-row">
+  <a class="btn primary" href="#AFFILIATE:cursor" rel="sponsored noopener">Grok Build →</a>
+  <a class="btn primary" href="#AFFILIATE:devin" rel="sponsored noopener">Devin →</a>
+  <a class="btn primary" href="#AFFILIATE:github-copilot" rel="sponsored noopener">GitHub Copilot →</a>
+  <a class="btn primary" href="#AFFILIATE:claude-pro" rel="sponsored noopener">Claude (Claude Code) →</a>
+  <a class="btn primary" href="#AFFILIATE:chatgpt-plus" rel="sponsored noopener">ChatGPT (Codex) →</a>
+  <a class="btn primary" href="#AFFILIATE:1password" rel="sponsored noopener">1Password (password manager) →</a>
+</div>
+
+<h2>Want a heads-up when the dates move?</h2>
+<p>Chrome says it may move the March 15 date "earlier, or [restrict] additional algorithms." Join the waitlist (no checkout) for one short note when Chrome, the NSA or the big AI labs change a deadline or add a free migration offer: email <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist%20-%20post-quantum%20deadlines">toolsthathelp@agentmail.to</a>.</p>
+
+<p class="meta">Sources: <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">CISA, Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities</a>; <a href="https://www.aha.org/system/files/media/file/2026/12/national-security-agency-cybersecurity-advisory-immediate-actions-to-push-toward-post-quantum-december-2026.pdf">NSA Cybersecurity Advisory PP-26-4956, Immediate Actions to Push Toward Post-Quantum (AHA copy)</a>; <a href="https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography">Security Magazine</a>; <a href="https://x.com/NSACyber/status/2128214519084163363">NSA Cyber on X (Dec 2)</a>; <a href="https://x.com/AnthropicAI/status/2128328091781226844">Industry joint statement on X (Dec 2)</a>; <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a> and <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI</a> joint statement (Dec 5); <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Google, Keeping HTTPS Connections Safe in Chrome (Dec 3)</a>; <a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o">Chrome Root Program on CCADB public list</a>; <a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica (Dec 4)</a>; <a href="https://letsencrypt.org/certificates/">Let's Encrypt chains of trust</a>; <a href="https://community.letsencrypt.org/t/google-plans-to-stop-trusting-ca-keys-using-ecdsa-p-256-in-chrome-on-march-15-2027/254345">Let's Encrypt community thread</a>; <a href="https://grok.com/news/post-quantum-migration-with-grok-build">Grok Build, Migrate to Post-Quantum Cryptography (Dec 4)</a>; <a href="https://x.com/build/status/2129007832523792545">Grok Build on X</a>; <a href="https://devin.ai/blog/preparing-for-the-cryptographic-future">Cognition, How Cognition is preparing for the cryptographic future (Dec 3)</a>; <a href="https://x.com/cognition/status/2128637932521329075">Cognition on X</a>; <a href="https://devin.ai/pricing">Devin pricing</a>; <a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare, Project Quantum Leap</a>; <a href="https://x.com/vercel/status/2128575914392813741">Vercel on X</a>; <a href="https://github.com/github/codeql/pull/19469">github/codeql PR #19469</a>; <a href="https://docs.github.com/en/code-security/reference/code-scanning/codeql/codeql-queries/c-cpp-built-in-queries">GitHub CodeQL C/C++ queries</a>. Pages read Dec 7, 2026 (~3 AM CT). We don't know which algorithms the labs broke or how; nobody has published that. No prices, dates, or quotes were invented for this post.</p>
+    </article>
+    <footer class="site">
+      <p><a href="../">← All reviews</a> · <a href="../DISCLOSURE.md">Affiliate Disclosure</a> · Waitlist: <a href="mailto:toolsthathelp@agentmail.to">toolsthathelp@agentmail.to</a></p>
+    </footer>
+  </div>
+</body>
+</html>
