@@ -362,4 +362,16 @@
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
+  <url>
+    <loc>https://dmarzejon.github.io/aff-intel/posts/devin-red-teaming-free-ai-pentest-through-jan-2027-vs-codex-security-claude-cyber-verification-mythos-grok-build-security-review-copilot-codeql-2026.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://dmarzejon.github.io/aff-intel/posts/ai-deals-deadlines-calendar-dec-2026-2027.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
