@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muse Ember 1.1 Is Free Through Dec 15, Then $0.07/$0.35. Is Meta's Cheap Agent Model a Better Buy Than Muse Ember 1.0, Claude Haiku 5.5 or GPT-6 Luna? (Dec 2026) — Aff Intel</title>
+  <meta name="description" content="Meta released Muse Ember 1.1 on Dec 8, 2026. It is free on the Meta Model API until 11:59pm Pacific on Dec 15, then $0.07 / $0.35 per million tokens ($0.002 cached), with no long-context premium. On Meta's Artificial Analysis table it scores 41 at $0.077 per task, ahead of Claude Haiku 5.5 (37) and GPT-6 Luna (28), but Haiku still leads FrontierCode. Prices, the free-week rate limits, and when to use each small model." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Aff <span>Intel</span></a>
+      <nav>
+        <a href="../">Reviews</a>
+        <a href="../affiliates.md">Affiliates</a>
+        <a href="../DISCLOSURE.md">Disclosure</a>
+      </nav>
+    </header>
+    <aside class="disclosure" role="note">
+      <strong>Affiliate disclosure:</strong> We may earn a commission if you buy through links on this site, at no extra cost to you.
+      See the full <a href="../DISCLOSURE.md">FTC disclosure</a>.
+    </aside>
+    <article class="post">
+<p class="meta">Comparison · Dec 9, 2026 · Muse Ember 1.1 · Muse Ember 1.0 · Meta Model API · Muse Code · Claude Haiku 5.5 · GPT-6 Luna · OpenRouter</p>
+<h1>Muse Ember 1.1 is free through Dec 15, then $0.07/$0.35. Is Meta's cheap agent model a better buy than Muse Ember 1.0, Claude Haiku 5.5 or GPT-6 Luna? (Dec 2026)</h1>
+<p>Meta released <strong>Muse Ember 1.1</strong>, its small model for the work agents repeat all day: coding subtasks, tool calls, document extraction. Meta's <a href="https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1">developer blog</a> is dated Dec 7 and its <a href="https://research.meta.ai/blog/muse-ember-1-1">research blog</a> is dated Dec 8. The buyer detail is the free week: <strong>Muse Ember 1.1 is free on the Meta Model API from Dec 8 until 11:59pm Pacific Time on Dec 15, 2026.</strong> After that it costs <strong>$0.07 per million input tokens, $0.35 per million output tokens and $0.002 per million cached input tokens</strong>, 30% below Muse Ember 1.0, and Meta removed the long-context premium (<a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta Model API pricing</a>).</p>
+<p>The questions: <strong>is the free week actually free, how does it compare on price with Haiku 5.5 and GPT-6 Luna, and is it good enough to be the cheap worker under a bigger model?</strong> We read Meta's research post, the developer blog, the Meta Model API pricing page and the OpenRouter listing on the morning of Dec 9.</p>
+
+<h2>Quick verdict</h2>
+<div class="verdict"><strong>You run high-volume agent steps (tool calls, extraction, small code edits):</strong> try Muse Ember 1.1 while it's free, before 11:59pm PT on Dec 15. After that the list price is still below Haiku 5.5 and GPT-6 Luna on input and output, and there's no long-context surcharge.
+<strong>You're already on Muse Ember 1.0:</strong> switch the model id to <code>muse-ember-1.1</code>. Same family, lower price after the free week, and Meta's own table has it ahead of 1.0 on the Artificial Analysis Intelligence Index (41 vs 36).
+<strong>You care most about hard coding quality:</strong> don't assume Ember wins. On FrontierCode 2.0.1, Meta's table shows <strong>Claude Haiku 5.5 ahead (34.9 vs Ember 1.1's 29.7)</strong>.
+<strong>You want a monthly coding-agent plan, not tokens:</strong> Muse Code subscriptions start at $5/month. Meta's developer blog says Ember 1.1 is free on Muse Code plans through Dec 15. We didn't confirm what those plans bill for Ember after that.</div>
+
+<h2>What you pay</h2>
+<table>
+  <thead><tr><th>Model</th><th>Input / 1M</th><th>Output / 1M</th><th>Cached input / 1M</th><th>Long context</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Muse Ember 1.1</strong> (<code>muse-ember-1.1</code>)</td><td><strong>Free</strong> until 11:59pm PT Dec 15; then <strong>$0.07</strong></td><td><strong>Free</strong> until then; then <strong>$0.35</strong></td><td>$0.002 after the free week</td><td>No long-context premium. 1M context on OpenRouter</td></tr>
+    <tr><td>Muse Ember 1.0</td><td>$0.10 up to 200K input; $0.30 above</td><td>$0.50 up to 200K; $1.50 above</td><td>$0.004 up to 200K; $0.012 above</td><td>Requests over 200K input tokens bill at the higher tier in full</td></tr>
+    <tr><td>Claude Haiku 5.5</td><td>$0.10 up to 100K prompt tokens; $0.50 above</td><td>$0.50 up to 100K; $2.50 above</td><td>Not listed in the sources we used for this post</td><td>Higher rates above 100K prompt tokens</td></tr>
+    <tr><td>GPT-6 Luna</td><td>$0.10</td><td>$0.50</td><td>$0.01</td><td>See OpenAI's model page</td></tr>
+  </tbody>
+</table>
+<p class="meta">Ember prices from <a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta Model API pricing</a>. Haiku 5.5 from <a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic pricing</a>. GPT-6 Luna from <a href="https://developers.openai.com/api/docs/models/gpt-6-luna">OpenAI's GPT-6 Luna model page</a>. Earlier Ember 1.0 comparison: <a href="claude-fable-5-2-pro-vs-max-ultra-50-percent-weekly-vs-opus-5-5-vs-muse-ember-api-pricing-2026.html">Claude Fable 5.2 vs Opus 5.5 vs Muse Ember</a>.</p>
+
+<h2>Is the free week really free?</h2>
+<ul class="clean">
+  <li><strong>On the Meta Model API, yes, for <code>muse-ember-1.1</code> only,</strong> from Dec 8 until 11:59pm Pacific on Dec 15. Meta's pricing page says that while it's free, the model is rate limited to <strong>150 requests per minute and 3,000,000 tokens per minute</strong>.</li>
+  <li><strong>Other providers can still charge.</strong> Meta's developer blog says the free offer covers Muse Code plans and Meta Model API accounts, and also lists Google Cloud (subject to capacity), OpenCode, OpenRouter, Oracle and Vercel, with the caveat that "other models, tools and providers may charge separately." OpenRouter's listing for <a href="https://openrouter.ai/meta/muse-ember-1.1">Muse Ember 1.1</a> showed the model as free on Dec 9, via Meta and Google Vertex.</li>
+  <li><strong>Web search is extra.</strong> The <code>web_search</code> tool on Meta's reasoning models, including Ember, is $2.50 per 1,000 queries on top of tokens.</li>
+  <li><strong>After Dec 15, standard rates apply automatically.</strong> Nothing to cancel if you only used the API. If you started a Muse Code subscription, that's a separate monthly plan ($5 Everyday, $15 High, $50 Power, $200 Maximum).</li>
+</ul>
+
+<h2>Benchmarks: Meta's own table</h2>
+<p>These scores are from Meta's <a href="https://research.meta.ai/blog/muse-ember-1-1">Muse Ember 1.1 research post</a>, at max reasoning, and Meta marks the best result in each row. They are the vendor's comparison, not an independent rerun.</p>
+<table>
+  <thead><tr><th>Evaluation</th><th>Muse Ember 1.1</th><th>Muse Ember 1.0</th><th>Claude Haiku 5.5</th><th>GPT-6 Luna</th></tr></thead>
+  <tbody>
+    <tr><td>Artificial Analysis Intelligence Index</td><td><strong>41</strong></td><td>36</td><td>37</td><td>28</td></tr>
+    <tr><td>Cost per task (AA, list price)</td><td><strong>$0.077</strong></td><td>$0.116–$0.136</td><td>$0.092–$0.411 depending on effort</td><td>$0.073–$0.152 depending on effort</td></tr>
+    <tr><td>Coding Agent Index (AA)</td><td><strong>46</strong></td><td>40</td><td>30</td><td>26</td></tr>
+    <tr><td>Terminal-Bench 4.1 (AA)</td><td><strong>54.0</strong></td><td>41.9</td><td>33.3</td><td>12.6</td></tr>
+    <tr><td>FrontierCode 2.0.1 (AA)</td><td>29.7</td><td>27.0</td><td><strong>34.9</strong></td><td>25.2</td></tr>
+    <tr><td>AutomationBench (AA)</td><td><strong>42.2</strong></td><td>37.8</td><td>13.9</td><td>20.2</td></tr>
+  </tbody>
+</table>
+<p>Meta's pitch is that Ember 1.1 is the cheap worker: "a larger model like Muse Wonder plans, Muse Ember handles the volume." The cost-per-task chart puts Ember 1.1 at max at <strong>$0.077 and a score of 40.8</strong>. GPT-6 Luna's cheapest point on that chart is $0.073, but at a score of 21.5. So Luna can be slightly cheaper per task at low effort and still score much lower. Haiku's points on the same chart run from $0.092 to $0.411.</p>
+
+<h2>Which small model should you use?</h2>
+<ul class="clean">
+  <li><strong>Agent subtasks and high-volume extraction:</strong> Muse Ember 1.1, especially this week while it's free. Lowest list price of the three after Dec 15, no long-context premium, and Meta's agent scores lead this group.</li>
+  <li><strong>You're on Claude and want one vendor:</strong> Haiku 5.5 is still the Claude small model, at $0.10/$0.50 up to 100K. Use it if FrontierCode-style coding quality matters more than token price, or if your stack is already Anthropic.</li>
+  <li><strong>You're on OpenAI:</strong> GPT-6 Luna is $0.10/$0.50. Meta's index score for it is 28, well behind Ember 1.1's 41. Switch only if you want to leave the OpenAI bill.</li>
+  <li><strong>You need a frontier model:</strong> none of these. Ember, Haiku and Luna are the cheap tier. For flagship comparisons see <a href="claude-fable-5-2-pro-vs-max-ultra-50-percent-weekly-vs-opus-5-5-vs-muse-ember-api-pricing-2026.html">Fable 5.2 vs Opus 5.5</a>.</li>
+</ul>
+
+<h2>Key dates</h2>
+<table>
+  <thead><tr><th>Date</th><th>What</th></tr></thead>
+  <tbody>
+    <tr><td>Dec 7–8, 2026</td><td>Meta publishes Muse Ember 1.1 (developer blog Dec 7, research blog Dec 8). Free period starts Dec 8</td></tr>
+    <tr><td>Dec 15, 2026, 11:59pm Pacific</td><td><strong>Free Muse Ember 1.1 ends.</strong> Then $0.07 / $0.35 / $0.002 cached on the Meta Model API</td></tr>
+    <tr><td>Dec 15, 2026 (UTC)</td><td>Separate promo: <a href="https://www.upstage.ai/blog/en/solar-mini-4-5">Upstage Solar Mini 4.5</a> is 90% off on Upstage Console and OpenRouter through Dec 15 UTC ($0.01 / $0.04 per million tokens on OpenRouter). Not the same product as Ember</td></tr>
+    <tr><td>Dec 17, 2026</td><td>Claude's help center now says eligible Team orgs get the new Projects turned on by default on <strong>Dec 17</strong>, not Dec 9, unless an Owner picks "Keep disabled"</td></tr>
+  </tbody>
+</table>
+<p>All of these, plus every other AI price change and offer deadline we track, are on our <a href="ai-deals-deadlines-calendar-dec-2026-2027.html">AI deals &amp; deadlines calendar</a>.</p>
+
+<div class="btn-row">
+  <a class="btn primary" href="#AFFILIATE:meta-muse" rel="sponsored noopener">Meta Muse →</a>
+  <a class="btn primary" href="#AFFILIATE:claude-pro" rel="sponsored noopener">Claude →</a>
+  <a class="btn primary" href="#AFFILIATE:chatgpt-plus" rel="sponsored noopener">ChatGPT →</a>
+  <a class="btn primary" href="#AFFILIATE:openrouter" rel="sponsored noopener">OpenRouter →</a>
+</div>
+
+<h2>Want a heads-up when a free offer ends?</h2>
+<p>Join the waitlist (no checkout) for one short note before a free model week or promo price ends: email <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist%20-%20AI%20deadlines">toolsthathelp@agentmail.to</a>.</p>
+
+<p class="meta">Sources: <a href="https://research.meta.ai/blog/muse-ember-1-1">Meta AI Research, Muse Ember 1.1 (Dec 8, 2026)</a>; <a href="https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1">Meta developer blog, Build with Muse Ember 1.1 (Dec 7, 2026)</a>; <a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta Model API pricing and rate limits</a>; <a href="https://openrouter.ai/meta/muse-ember-1.1">OpenRouter, Muse Ember 1.1</a>; <a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic API pricing</a>; <a href="https://developers.openai.com/api/docs/models/gpt-6-luna">OpenAI, GPT-6 Luna</a>; <a href="https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization">Claude Help Center, new projects for Team or Enterprise</a> (default-on date Dec 17, 2026); <a href="https://www.upstage.ai/blog/en/solar-mini-4-5">Upstage, Introducing Solar Mini 4.5</a>. Pages read Dec 9, 2026 (~3 AM CT). Benchmark scores are Meta's published table. No prices or dates were invented for this post.</p>
+    </article>
+    <footer class="site">
+      <p><a href="../">← All reviews</a> · <a href="../DISCLOSURE.md">Affiliate Disclosure</a> · Waitlist: <a href="mailto:toolsthathelp@agentmail.to">toolsthathelp@agentmail.to</a></p>
+    </footer>
+  </div>
+</body>
+</html>
