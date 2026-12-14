@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/posts/ai-deals-deadlines-calendar-dec-2026-2027.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -389,6 +389,12 @@
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/posts/claude-duet-out-of-research-preview-no-waitlist-153-countries-team-dec-17-vs-chatgpt-dots-plus-gemini-tasks-2026.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://dmarzejon.github.io/aff-intel/posts/gpt-6-3-astra-same-8-40-api-3x-chatgpt-usage-persistent-mode-audio-video-vs-claude-fable-5-2-opus-5-5-gemini-4-neon-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
