@@ -35,6 +35,7 @@
 | `kiro` | Kiro (AWS) | `#AFFILIATE:kiro` | _pending_ | Kiro Pro $20 / Pro+ $40 / Pro Max $100 / Power $200 credit plans (Amazon Ergo preview at 1.2x credits) — partner link TBD |
 | `minimax` | MiniMax (M Plan / API) | `#AFFILIATE:minimax` | _pending_ | MiniMax M Plan Go/Explore/Build/Scale ($22/$55/$132/$200; also unlocks MiniMax Code) and pay-as-you-go API (MiniMax M4 $0.80/$3.10) — partner link TBD |
 | `1password` | 1Password | `#AFFILIATE:1password` | _pending_ | Password manager (individual / families / business); recommended baseline for individuals in post-quantum coverage — partner link TBD |
+| `suno` | Suno | `#AFFILIATE:suno` | _pending_ | Suno Pro / Premier / Platinum (AI music, v6.1) — partner link TBD |
 
 ## Placeholder convention
 
@@ -79,3 +80,4 @@ Affiliate Bot should rewrite `href="#AFFILIATE:<slug>"` → live URL and optiona
 | kiro | https://kiro.dev/pricing/ |
 | minimax | https://www.minimax.io/m-plan |
 | 1password | https://1password.com/ |
+| suno | https://suno.com/ |
