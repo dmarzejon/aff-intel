@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -256,7 +256,7 @@
   </url>
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/posts/gemini-decision-1-vs-openai-decisions-gpt-6-luna-vs-jev-vs-cloudflare-clef-decision-model-api-pricing-2026.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -286,7 +286,7 @@
   </url>
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/posts/gemini-4-neon-ai-pro-vs-ultra-api-3-15-no-free-tier-vs-carbon-dec-1-gpt-6-2-sol-astra-claude-opus-5-5-copilot-cursor-2026.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/posts/ai-deals-deadlines-calendar-dec-2026-2027.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -401,6 +401,12 @@
   <url>
     <loc>https://dmarzejon.github.io/aff-intel/posts/openai-skydive-chatgpt-mac-computer-use-pro-100-5-hours-week-business-premium-vs-claude-computer-use-gemini-mac-2026.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://dmarzejon.github.io/aff-intel/posts/lyria-4-free-in-google-flow-music-api-0-10-per-song-stem-editing-vs-suno-v6-1-pro-premier-2026.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
