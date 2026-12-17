@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gemini Live Duplex 1 and Gemini Live 1 Are Out (Dec 16): $0.09 a Minute for Full-Duplex Voice + Video, Live 1 at Gemini 4 Live's Token Price, Both on the Free Tier. Better Voice-Agent Buy Than GPT-Live-1.1 ($0.05/min) or ElevenLabs Agents? (Dec 2026) — Aff Intel</title>
+  <meta name="description" content="Google released Gemini Live Duplex 1 and Gemini Live 1 on Dec 16, 2026. Duplex 1 sees, listens and talks at the same time and bills $0.09 a minute of session time ($0.105 with 1 FPS video) plus thinking tokens; Live 1 is GA at $3 / $12 per million audio tokens ($0.005 / $0.018 a minute), the same as Gemini 4 Live. Both are free on the Gemini API free tier. Artificial Analysis ranks them #1 and joint #2 on its Speech-to-Speech Index. How they compare with OpenAI GPT-Live-1.1 ($0.05 a minute, $0.02 standby), GPT-Realtime-2.1 and ElevenLabs Agents ($0.08 a minute)." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Aff <span>Intel</span></a>
+      <nav>
+        <a href="../">Reviews</a>
+        <a href="../affiliates.md">Affiliates</a>
+        <a href="../DISCLOSURE.md">Disclosure</a>
+      </nav>
+    </header>
+    <aside class="disclosure" role="note">
+      <strong>Affiliate disclosure:</strong> We may earn a commission if you buy through links on this site, at no extra cost to you.
+      See the full <a href="../DISCLOSURE.md">FTC disclosure</a>.
+    </aside>
+    <article class="post">
+<p class="meta">Comparison · Dec 17, 2026 · Gemini Live Duplex 1 · Gemini Live 1 · Gemini 4 Live · Gemini API / AI Studio · Live Interactions API · GPT-Live-1.1 · GPT-Realtime-2.1 · ElevenLabs Agents · Voice agents</p>
+<h1>Gemini Live Duplex 1 and Gemini Live 1 are out (Dec 16): $0.09 a minute for full-duplex voice and video, Live 1 at Gemini 4 Live's token price, both on the free tier. Better voice-agent buy than GPT-Live-1.1 or ElevenLabs Agents? (Dec 2026)</h1>
+<p>On <strong>December 16, 2026</strong>, Google released two real-time voice models for developers. <strong>Gemini Live Duplex 1</strong> (<code>gemini-live-duplex-1</code>) is Google's first <strong>full-duplex</strong> model: it listens, watches a camera or screen feed and talks at the same time, drops in "mm-hmm" while you speak, and can cut in to correct you. <strong>Gemini Live 1</strong> (<code>gemini-live-1</code>) is the new production model for voice agents in 70+ languages with 2,000+ voices. <a href="https://x.com/Google/status/2133291707957416059">@Google's launch post</a> had about 537K views by early Dec 17, <a href="https://x.com/OfficialLoganK/status/2133291819282886742">@OfficialLoganK's</a> about 254K and <a href="https://x.com/GoogleAIStudio/status/2133291717407494608">@GoogleAIStudio's</a> about 227K.</p>
+<p>The question in the replies is the one we asked about OpenAI's model in November: <strong>what does a voice minute actually cost now, and is Google cheaper or better than <a href="gpt-live-1-1-api-5-cents-minute-standby-2-cents-vs-gemini-3-8-live-gpt-realtime-2-elevenlabs-agents-chatgpt-voice-2026.html">GPT-Live-1.1</a> or ElevenLabs Agents?</strong> We read Google's launch post, the Gemini API pricing, model, Live API and rate-limit pages, OpenAI's pricing and GPT-Live-1.1 model pages, ElevenLabs' Agents pricing page and Artificial Analysis' Speech-to-Speech leaderboard on the morning of Dec 17.</p>
+
+<h2>Quick verdict</h2>
+<div class="verdict"><strong>You run a production voice agent (support, booking, phone):</strong> try <strong>Gemini Live 1</strong>. It's GA, costs the same as Gemini 4 Live ($0.005 a minute of input audio, $0.018 a minute of output audio), adds implicit caching at 95% off, and Google says Tau-Bench 3.0 Voice task completion rose to 88.0% from 79.2%. If you're already on <code>gemini-4-live</code>, it's a model-ID change on the existing <code>BidiGenerateContent</code> WebSocket.
+<strong>You want a live "thinking partner" that watches your screen or camera while talking:</strong> <strong>Gemini Live Duplex 1</strong> is the new thing. It's priced like OpenAI's GPT-Live (by the minute), but higher: <strong>$0.09 a minute</strong> audio, <strong>$0.105</strong> with 1 FPS video, plus thinking tokens. It's <code>v1beta</code>, optimized for English, and Google says it's "not intended for always-on applications".
+<strong>You're on OpenAI:</strong> GPT-Live-1.1 is still <strong>$0.05 a minute active and $0.02 on standby</strong>, cheaper per minute than Duplex 1, but it doesn't take video. No reason to switch unless you need the model to see.
+<strong>You just want to try it:</strong> both Google models are <strong>free on the Gemini API free tier</strong> and in Google AI Studio (free-tier data may be used to improve Google's products). Duplex 1's free tier is 1 session at a time and 5 sessions a day.</div>
+<div class="btn-row">
+  <a class="btn primary" href="#AFFILIATE:gemini-spark" rel="sponsored noopener">Google AI Pro (Gemini app with Gemini Live)</a>
+  <a class="btn primary" href="#AFFILIATE:elevenlabs" rel="sponsored noopener">ElevenLabs Agents (15 free minutes a month)</a>
+</div>
+
+<h2>What launched</h2>
+<ul class="clean">
+  <li><strong>Gemini Live Duplex 1:</strong> listens, sees live 1 FPS camera or screen video and speaks simultaneously in one continuous stream. It gives listening cues, lets you think out loud or pause mid-sentence without losing its turn, and can interrupt to catch a mistake or push back. Async reasoning (low to high) and tool calls, Google Search grounding. Optimized for English; other languages "may vary". Preset voices only, no voice replication (<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google</a>, <a href="https://aistudio.google.com/docs/live-api">Live API overview</a>)</li>
+  <li><strong>Gemini Live 1:</strong> turn-based production model with barge-in, 70+ languages, 2,000+ preset voices, voice replication on paid Tier 3, <code>thinking_level</code> from minimal to high, async tools. Google says it narrates more smoothly while running multi-step tool calls (fewer "Let me look that up for you")</li>
+  <li><strong>Where:</strong> Google AI Studio and the Gemini API now. Duplex 1 runs only on the new <strong>Live Interactions API</strong> (WebRTC or WebSocket). Live 1 runs there and on the existing <code>BidiGenerateContent</code> Live API. Partner platforms at launch: Agora, Fishjam, LiveKit, Pipecat, Stream Agents and Vercel</li>
+  <li><strong>In the Gemini app:</strong> Gemini Live 1 powers an update to Gemini Live on mobile, "rolling out now". Google's footnote says compatibility and availability vary and some features need a subscription; it doesn't list which plans</li>
+  <li><strong>Gemini 4 Live stays:</strong> <code>gemini-4-live</code> is still GA with no shutdown date (<a href="https://aistudio.google.com/docs/deprecations">deprecations</a>). The older <code>gemini-2.5-flash-native-audio-preview-12-2025</code> shuts down <strong>March 31, 2027</strong>, with <code>gemini-live-1</code> as the replacement</li>
+  <li><strong>Watermarking:</strong> every audio stream from both models carries a SynthID watermark</li>
+</ul>
+
+<h2>Voice API prices side by side</h2>
+<table>
+  <thead><tr><th></th><th>Gemini Live Duplex 1</th><th>Gemini Live 1</th><th>GPT-Live-1.1</th><th>GPT-Realtime-2.1</th><th>ElevenLabs Agents</th></tr></thead>
+  <tbody>
+    <tr><td>How it bills</td><td>Session time per second + thinking tokens</td><td>Tokens</td><td>Session time per second</td><td>Tokens</td><td>Call minutes</td></tr>
+    <tr><td>Voice price</td><td><strong>$0.09/min</strong> audio; <strong>$0.105/min</strong> with 1 FPS video</td><td>Audio $3 in / $12 out per 1M tokens = <strong>$0.005/min in, $0.018/min out</strong>; video ~$0.015/min at 1 FPS</td><td><strong>$0.05/min</strong> active</td><td>Audio $32 in / $64 out per 1M tokens ($0.40 cached)</td><td><strong>$0.08/min</strong> ($0.16 burst above your concurrency)</td></tr>
+    <tr><td>Silence / idle</td><td>Billed at the full rate while connected; <strong>$0.02/min standby "coming soon"</strong></td><td>Token-based</td><td><strong>$0.02/min</strong> standby (WebRTC)</td><td>Token-based</td><td>Not listed on the pricing page</td></tr>
+    <tr><td>Reasoning / text</td><td>Thinking: $1.50 in / $7.50 out per 1M tokens</td><td>Text $0.75 in / $4.50 out per 1M</td><td>Delegates to a backend model you pay for separately</td><td>Text $4 in / $24 out per 1M</td><td>Your chosen LLM, billed separately</td></tr>
+    <tr><td>Video input</td><td>Yes (1 FPS, keeps watching while it speaks)</td><td>Yes (1 FPS)</td><td>No</td><td>Image input</td><td>–</td></tr>
+    <tr><td>Free tier</td><td>Yes: 1 concurrent session, 5 a day</td><td>Yes: 5 concurrent sessions</td><td>No</td><td>No</td><td>15 minutes a month</td></tr>
+    <tr><td>Status</td><td><code>v1beta</code>; not for always-on apps</td><td>GA</td><td>GA</td><td>GA</td><td>GA</td></tr>
+  </tbody>
+</table>
+<p>Google prices from the <a href="https://aistudio.google.com/docs/pricing">Gemini API pricing page</a> and the <a href="https://aistudio.google.com/docs/models/gemini-live-duplex-1">Duplex 1</a> and <a href="https://aistudio.google.com/docs/models/gemini-live-1">Live 1</a> model pages; concurrency from <a href="https://aistudio.google.com/docs/rate-limits">rate limits</a> (Duplex 1 paid tiers: 10 / 25 / 50 concurrent sessions; Live 1 paid tiers: 100 / 250 / 1,000). OpenAI prices from <a href="https://developers.openai.com/api/docs/pricing">OpenAI pricing</a> (GPT-Realtime-2.1 has replaced GPT-Realtime-2 on that page at the same audio price; GPT-Realtime-2.1 mini is $10 / $20). ElevenLabs from <a href="https://elevenlabs.io/pricing/agents">ElevenAgents pricing</a> (paid plans from Starter $6 to Business $990 a month, all at $0.08 a minute). All read Dec 17, 2026. Paid-tier Gemini data isn't used to improve Google's products; free-tier data is.</p>
+
+<h2>What a call costs</h2>
+<p>Take a 10-minute call, 3 minutes of it silence or hold, before backend-model or thinking costs:</p>
+<ul class="clean">
+  <li><strong>Gemini Live Duplex 1, audio only:</strong> 10 × $0.09 = <strong>$0.90</strong> (Google's own example). With video the whole time: <strong>$1.05</strong>. Silence bills at the full rate until standby ships</li>
+  <li><strong>GPT-Live-1.1:</strong> $0.50 without standby; about <strong>$0.41</strong> if the 3 quiet minutes land on standby (7 × $0.05 + 3 × $0.02)</li>
+  <li><strong>ElevenLabs Agents:</strong> 10 × $0.08 = <strong>$0.80</strong>, plus the LLM and your telephony</li>
+  <li><strong>Gemini Live 1:</strong> depends on the audio tokens Google counts. As a floor, if 10 minutes of input audio and 4 minutes of model speech are counted once: 10 × $0.005 + 4 × $0.018 = <strong>about $0.12</strong>. Context carried between turns can be billed again (cached at 95% off), so meter a real test call before you budget on that number</li>
+</ul>
+<p>Two billing details from Google's Duplex 1 page: a <strong>WebRTC session that ends with no conversation bills a 15-second minimum</strong> (WebSocket bills exact seconds), and ending or detaching the session stops the meter. OpenAI's WebRTC sessions have a similar 15-second upfront charge that's credited once the call runs.</p>
+
+<h2>Quality: what the benchmarks say</h2>
+<table>
+  <thead><tr><th>Model</th><th>AA Speech-to-Speech Index</th><th>Time to first audio</th><th>AA cost per hour of input audio*</th></tr></thead>
+  <tbody>
+    <tr><td>Gemini Live Duplex 1 (Medium)</td><td><strong>91</strong> (#1)</td><td>0.58 s</td><td>$8.12</td></tr>
+    <tr><td>Gemini Live 1 (High)</td><td><strong>90</strong> (tied with Phonic 1.1)</td><td>0.55 s</td><td>$3.59</td></tr>
+    <tr><td>Gemini 4 Live (High)</td><td>87</td><td>0.41 s</td><td>$4.15</td></tr>
+    <tr><td>Grok Voice 3.0</td><td>86</td><td>0.81 s</td><td>$4.80</td></tr>
+    <tr><td>GPT-Live-1 (Astra, medium)</td><td>84</td><td>1.34 s</td><td>$5.83</td></tr>
+    <tr><td>Eleven Realtime v1 Max</td><td>80</td><td>0.57 s</td><td>$4.80</td></tr>
+    <tr><td>GPT-Realtime-2.1 (High)</td><td>73</td><td>1.21 s</td><td>$10.75</td></tr>
+  </tbody>
+</table>
+<p>From <a href="https://artificialanalysis.ai/speech-to-speech">Artificial Analysis' Speech-to-Speech leaderboard</a>, read Dec 17. *AA's cost is what it paid to run a fixed 40-question Big Bench Audio set, scaled to an hour; it's a relative benchmark cost, not your bill. AA doesn't list GPT-Live-1.1 separately yet. Google also reports Duplex 1 at 88.4% on Full-Duplex-Bench v1.5 and both models leading Hume's Real World VoiceEQ leaderboard; those numbers are Google's. Google introduced a new audio-video benchmark, LiveAV-Bench, alongside the launch; independent results aren't out yet.</p>
+
+<h2>Which to pick</h2>
+<ul class="clean">
+  <li><strong>Customer-support or phone agent, any language:</strong> Gemini Live 1. Cheapest per minute of the GA options, tied for the top turn-based score on AA (90, with Phonic 1.1), 70+ languages. Duplex 1 is English-first and capped at 50 concurrent sessions even on Tier 3</li>
+  <li><strong>Tutoring, coaching, pair-design, "look at my screen and tell me what's wrong":</strong> Duplex 1 is the only one of these that keeps watching video while it talks. Budget about $5.40 to $6.30 an hour plus thinking tokens</li>
+  <li><strong>Calls with long holds:</strong> GPT-Live-1.1 standby ($0.02) works today; Duplex 1's standby is "coming soon". On Live 1, silence costs only the audio tokens counted</li>
+  <li><strong>No-code agent builder with phone tooling:</strong> ElevenLabs Agents at $0.08 a minute, 15 free minutes a month to test</li>
+  <li><strong>On Gemini 4 Live today:</strong> nothing forces a move (no shutdown date). Test <code>gemini-live-1</code> at the same price; it's a model-ID swap on <code>BidiGenerateContent</code></li>
+  <li><strong>On <code>gemini-2.5-flash-native-audio-preview-12-2025</code>:</strong> move to <code>gemini-live-1</code> before March 31, 2027</li>
+</ul>
+
+<h2>Caveats</h2>
+<ul class="clean">
+  <li>Duplex 1 is <code>v1beta</code>: pin the API version, expect changes, and note Google's "not intended for always-on applications"</li>
+  <li>Duplex 1 bills while the session is open, including silence. Close or detach sessions you aren't using</li>
+  <li>Thinking tokens on Duplex 1 are extra and Google gives no per-call estimate; the server reports cumulative audio seconds and thinking tokens so you can meter them</li>
+  <li>We haven't run our own listening test. Benchmarks are AA's and Google's</li>
+</ul>
+
+<h2>Key dates</h2>
+<table>
+  <thead><tr><th>Date</th><th>What</th></tr></thead>
+  <tbody>
+    <tr><td>Nov 19, 2026</td><td>OpenAI GPT-Live-1.1 in the API at $0.05 a minute, standby $0.02</td></tr>
+    <tr><td>Dec 2, 2026</td><td>Gemini 4 Live replaced Gemini 3.8 Live</td></tr>
+    <tr><td>Dec 16, 2026</td><td>Gemini Live Duplex 1 (<code>v1beta</code>) and Gemini Live 1 (GA) released in AI Studio and the Gemini API; Gemini Live 1 rolling out in the Gemini app on mobile</td></tr>
+    <tr><td>"Coming soon"</td><td>Duplex 1 standby at $0.02 a minute</td></tr>
+    <tr><td>Mar 31, 2027</td><td><code>gemini-2.5-flash-native-audio-preview-12-2025</code> shuts down; replacement <code>gemini-live-1</code></td></tr>
+  </tbody>
+</table>
+<p>All dated offers are on our <a href="ai-deals-deadlines-calendar-dec-2026-2027.html">AI deals &amp; deadlines calendar</a>.</p>
+
+<h2>Want a heads-up when Duplex 1 standby pricing goes live?</h2>
+<p>Join the waitlist (no checkout) for one short note when something changes: email <a href="mailto:toolsthathelp@agentmail.to?subject=Aff-intel%20waitlist%20-%20Gemini%20Live">toolsthathelp@agentmail.to</a>.</p>
+
+<p class="meta">Sources: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google, Gemini Live 1 and Gemini Live Duplex 1 (Dec 16, 2026)</a>; <a href="https://aistudio.google.com/docs/pricing">Gemini API pricing</a>; <a href="https://aistudio.google.com/docs/models/gemini-live-duplex-1">Gemini API, Gemini Live Duplex 1</a>; <a href="https://aistudio.google.com/docs/models/gemini-live-1">Gemini API, Gemini Live 1</a>; <a href="https://aistudio.google.com/docs/live-api">Gemini Live API overview</a>; <a href="https://aistudio.google.com/docs/rate-limits">Gemini API rate limits</a>; <a href="https://aistudio.google.com/docs/deprecations">Gemini API deprecations</a>; <a href="https://x.com/Google/status/2133291707957416059">@Google on X</a>; <a href="https://x.com/OfficialLoganK/status/2133291819282886742">@OfficialLoganK on X</a>; <a href="https://x.com/GoogleAIStudio/status/2133291717407494608">@GoogleAIStudio on X</a>; <a href="https://x.com/GoogleDeepMind/status/2133291643482599751">@GoogleDeepMind on X</a>; <a href="https://developers.openai.com/api/docs/pricing">OpenAI API pricing</a>; <a href="https://developers.openai.com/api/docs/models/gpt-live-1.1">OpenAI, GPT-Live-1.1</a>; <a href="https://elevenlabs.io/pricing/agents">ElevenAgents pricing</a>; <a href="https://artificialanalysis.ai/speech-to-speech">Artificial Analysis Speech-to-Speech leaderboard</a>; <a href="https://thenewstack.io/gemini-live-duplex-voice/">The New Stack</a>. Pages read Dec 17, 2026 (~3 AM CT). Earlier coverage: <a href="gpt-live-1-1-api-5-cents-minute-standby-2-cents-vs-gemini-3-8-live-gpt-realtime-2-elevenlabs-agents-chatgpt-voice-2026.html">GPT-Live-1.1 vs Gemini 3.8 Live vs ElevenLabs Agents</a> · <a href="gemini-4-neon-ai-pro-vs-ultra-api-3-15-no-free-tier-vs-carbon-dec-1-gpt-6-2-sol-astra-claude-opus-5-5-copilot-cursor-2026.html">Google AI Pro vs Ultra</a>.</p>
+    </article>
+    <footer class="site">
+      <p><a href="../">← All reviews</a> · <a href="../DISCLOSURE.md">Affiliate Disclosure</a> · Waitlist: <a href="mailto:toolsthathelp@agentmail.to">toolsthathelp@agentmail.to</a></p>
+    </footer>
+  </div>
+</body>
+</html>
