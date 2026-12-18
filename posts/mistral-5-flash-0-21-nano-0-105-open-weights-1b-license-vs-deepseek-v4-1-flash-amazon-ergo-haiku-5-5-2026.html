@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mistral 5 Flash ($0.21/$0.60) and Mistral 5 Nano ($0.105/$0.30) Are Out (Dec 17): Top Non-Chinese Open Weights With 1M Context, Half DeepSeek's Peak Output Price, and a $1B Revenue License Catch (Dec 2026) — Aff Intel</title>
+  <meta name="description" content="Mistral AI and NVIDIA released open-weight previews of Mistral 5 Flash (422B/24B active, $0.21/$0.60 per M tokens) and Mistral 5 Nano (95B/7B active, $0.105/$0.30) on Dec 17, 2026 with 1M context. Flash scores 40 on the Artificial Analysis Intelligence Index (#1 open-weight outside China) and 65 on Cyber (#1 open-weight). Read the modified MIT license catch ($1B revenue or MaaS) and how they compare with DeepSeek V4.1 Flash, Amazon Ergo 1.0, Muse Ember 1.1 and Claude Haiku 5.5." />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="../">Aff <span>Intel</span></a>
+      <nav>
+        <a href="../">Reviews</a>
+        <a href="../affiliates.md">Affiliates</a>
+        <a href="../DISCLOSURE.md">Disclosure</a>
+      </nav>
+    </header>
+    <aside class="disclosure" role="note">
+      <strong>Affiliate disclosure:</strong> We may earn a commission if you buy through links on this site, at no extra cost to you.
+      See the full <a href="../DISCLOSURE.md">FTC disclosure</a>.
+    </aside>
+    <article class="post">
+<p class="meta">Comparison · Dec 18, 2026 · Mistral 5 Flash · Mistral 5 Nano · NemoChonks · Open weights · DeepSeek V4.1 Flash · Amazon Ergo 1.0 · Muse Ember 1.1 · Claude Haiku 5.5 · API pricing</p>
+<h1>Mistral 5 Flash ($0.21/$0.60) and Mistral 5 Nano ($0.105/$0.30) are out (Dec 17): #1 non-Chinese open weights with 1M context, half DeepSeek's peak output price — and a $1B license catch (Dec 2026)</h1>
+
+<p>On <strong>December 17, 2026</strong>, Mistral AI released public previews of <strong>Mistral 5 Flash</strong> (<code>mistral-5-flash</code>) and <strong>Mistral 5 Nano</strong> (<code>mistral-5-nano</code>) — officially nicknamed the <em>NemoChonks</em> — jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. <a href="https://x.com/MistralAI/status/2133720536325972235">@MistralAI's announcement</a> passed 918K views and 13.3K likes overnight.</p>
+
+<p>Both models ship with open weights on Hugging Face, a <strong>1M-token context window</strong>, <strong>256K max output tokens</strong>, text + image input, and three reasoning effort tiers (<code>low</code>, <code>high</code> default, <code>max</code>). On the Artificial Analysis Intelligence Index v5.0.2, Flash scores <strong>40</strong> (40.4 per Mistral) — the highest score of any open-weight model developed outside China — and both models take #1 and joint #2 among open-weight models on the Cyber Index.</p>
+
+<div class="verdict">
+  <strong>Bottom line:</strong>
+  <ul>
+    <li><strong>Pick Mistral 5 Flash ($0.21 / $0.60 per M)</strong> if you want a Western open-weight or EU-hosted API model with 1M context. Its $0.60 output price is <strong>half DeepSeek V4.1 Flash's $1.20 peak output price</strong> (matching DeepSeek's off-peak rate 24/7), and it beats Amazon Ergo 1.0 (40 vs 38) at half the Artificial Analysis cost per task ($0.83 vs $1.67).</li>
+    <li><strong>Pick Mistral 5 Nano ($0.105 / $0.30 per M)</strong> if you self-host on a single NVIDIA Hopper GPU or want a cheap coding/cyber workhorse (~4x cheaper per task than Claude Haiku 5.5 on general intelligence, ~6x cheaper on coding agent tasks).</li>
+    <li><strong>Watch the license:</strong> this is <em>not</em> Apache 2.0. The <strong>Mistral 5 Ecosystem Open-Weight License</strong> (modified MIT) requires a paid commercial license if you operate a <strong>Model-as-a-Service (MaaS)</strong> business OR if your organization and affiliates exceed <strong>$1B in trailing 12-month revenue</strong>.</li>
+    <li><strong>Watch the closed-API budget floor:</strong> if you do not need open weights or EU/US self-hosting, Meta's closed <strong>Muse Ember 1.1</strong> ($0.07 / $0.35) scores 41 at <strong>$0.08/task</strong> on Artificial Analysis — roughly one-sixth of Nano's $0.48/task.</li>
+  </ul>
+</div>
+
+<h2>Exact specs and Mistral API pricing</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Model</th>
+      <th>Total / active params</th>
+      <th>Context / max output</th>
+      <th>Input / cached / output (USD per 1M)</th>
+      <th>AA Intelligence Index (cost/task)</th>
+      <th>AA Cyber / Coding Agent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Mistral 5 Flash</strong> (<code>mistral-5-flash</code>)</td>
+      <td>422.1B / 24.1B (+1.6B vision)</td>
+      <td>1M / 256K</td>
+      <td><strong>$0.21</strong> / $0.025 / <strong>$0.60</strong></td>
+      <td><strong>40</strong> ($0.83/task)</td>
+      <td><strong>65</strong> / 43 ($0.67/task)</td>
+    </tr>
+    <tr>
+      <td><strong>Mistral 5 Nano</strong> (<code>mistral-5-nano</code>)</td>
+      <td>95.2B / 6.7B (+1.6B vision)</td>
+      <td>1M / 256K</td>
+      <td><strong>$0.105</strong> / $0.0125 / <strong>$0.30</strong></td>
+      <td><strong>36</strong> ($0.48/task)</td>
+      <td><strong>64</strong> / 31 ($0.35/task)</td>
+    </tr>
+    <tr>
+      <td><strong>DeepSeek V4.1 Flash (1214)</strong></td>
+      <td>Open weights</td>
+      <td>—</td>
+      <td>$0.30 / $0.01 / $1.20 peak ($0.15 / $0.60 off-peak)</td>
+      <td>41 ($0.86/task)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>Amazon Ergo 1.0</strong></td>
+      <td>Open weights (55B active)</td>
+      <td>—</td>
+      <td>$1.00 / $0.03 / $3.00 global Bedrock ($1.10/$3.30 US)</td>
+      <td>38 ($1.67/task)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>Muse Ember 1.1</strong> (closed)</td>
+      <td>Proprietary (Meta)</td>
+      <td>—</td>
+      <td>$0.07 / $0.002 / $0.35</td>
+      <td>41 ($0.08/task)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>Claude Haiku 5.5</strong> (closed)</td>
+      <td>Proprietary (Anthropic)</td>
+      <td>—</td>
+      <td>$0.10 / — / $0.50 (&le;100K); $0.50 / $2.50 (&gt;100K)</td>
+      <td>~36 ($1.87/task)</td>
+      <td>— / 30 ($2.25/task)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>Note on cached input:</em> Mistral's prompt caching drops input tokens by ~88% ($0.025/M on Flash, $0.0125/M on Nano). Both models also support Batching, Structured Outputs, Function Calling, Prefix, and Agents &amp; Conversations on Mistral's API, and are live on OpenRouter and Mistral Vibe (paid plans).</p>
+
+<h2>Where Mistral 5 actually wins — and where it doesn't</h2>
+<ol>
+  <li><strong>Open-weight intelligence outside China:</strong> Among open-weight models on Artificial Analysis, only Kimi K3.1 Pro (47) and DeepSeek V4.1 Flash 1214 (41) sit ahead of Mistral 5 Flash (40). Flash edges out Amazon Ergo (38) with less than half the active parameters (24.1B vs 55B) and half the cost per task ($0.83 vs $1.67).</li>
+  <li><strong>Cyber defense &amp; vulnerability patching:</strong> Flash (65) and Nano (64) lead open-weight models on the Artificial Analysis Cyber Index (tying Kimi K3.1 Pro at 64 and topping proprietary Grok 4.7 xhigh at 56). Mistral also highlights industry-leading refusal rates for malicious tasks.</li>
+  <li><strong>Single-GPU self-hosting (Nano):</strong> At 95.2B total / 6.7B active parameters, Nano fits on a single NVIDIA Hopper GPU — making it an unusually capable private VPC / on-prem option for teams under the $1B revenue threshold.</li>
+  <li><strong>Modest coding-agent gains:</strong> In Mistral Vibe, Flash hits 43 on the Artificial Analysis Coding Agent Index — only +2 points over Mistral Large 4 (high, 41), though at half the cost per task ($0.67 vs $1.34). Nano scores 31 at $0.35/task vs Claude Haiku 5.5's 30 at $2.25/task.</li>
+  <li><strong>Cost-per-task reality check:</strong> Because reasoning models spend output tokens thinking, per-token list price is not the whole bill. On Artificial Analysis's end-to-end Intelligence Index tasks, Nano averages $0.48/task and Flash $0.83/task — beating DeepSeek V4.1 Flash ($0.86), Amazon Ergo ($1.67), and Claude Haiku 5.5 ($1.87), but still well above closed Muse Ember 1.1 ($0.08/task).</li>
+</ol>
+
+<h2>Read the license before you self-host: the $1B and MaaS catch</h2>
+<p>Both Hugging Face repositories (<code>mistralai/NemoChonk-Flash-422B-A24B-Preview</code> and <code>mistralai/NemoChonk-Nano-95B-A7B-Preview</code>) use the <strong>Mistral 5 Ecosystem Open-Weight License</strong> (a modified MIT license). Section 2 requires a separate commercial license with Mistral <em>before</em> using the weights or derivatives if either condition applies:</p>
+<ul>
+  <li>You or your affiliates operate a <strong>Model-as-a-Service (MaaS)</strong> business giving third parties access for inference or post-training with meaningful control over inputs, parameters, or training data (embedding the model inside an end-user product feature or relaying requests to another host does <em>not</em> count as MaaS); <strong>or</strong></li>
+  <li>The aggregate revenue of you and your affiliates exceeds <strong>$1 billion USD</strong> over any consecutive 12 months.</li>
+</ul>
+<p>Section 3 carves out a temporary internal testing, evaluation, and benchmarking exemption. Startups, indie builders, and sub-$1B enterprises building internal tools or end-user SaaS features can self-host freely; Fortune 500 enterprises and third-party inference hosts need a Mistral commercial deal or must call Mistral's hosted API.</p>
+
+<h2>Sources &amp; verification</h2>
+<p>Sources: <a href="https://mistral.ai/news/mistral-5/">Mistral AI, Mistral 5. Nano and Flash</a> (Dec 17, 2026); <a href="https://docs.mistral.ai/llms/models/mistral-5-flash/llms.txt">Mistral Docs, Mistral 5 Flash</a>; <a href="https://docs.mistral.ai/llms/models/mistral-5-nano/llms.txt">Mistral Docs, Mistral 5 Nano</a>; <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md">Mistral 5 Ecosystem Open-Weight License (Hugging Face)</a>; <a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano">Artificial Analysis, Mistral 5 Flash and Nano</a> (Dec 17, 2026); <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">AWS Bedrock, Amazon Ergo 1.0</a>; <a href="https://aibriefing.io/trackers/api-pricing/">AI Briefing API Pricing Tracker</a>. Pages read Dec 18, 2026 (~3 AM CT). Earlier open-weights coverage: <a href="kimi-k3-1-pro-open-weights-hugging-face-mxfp4-license-hardware-vs-api-claude-chatgpt-2026.html">Kimi K3.1 Pro Open Weights</a> · <a href="ai-deals-deadlines-calendar-dec-2026-2027.html">AI Deals &amp; Deadlines Calendar</a>.</p>
+    </article>
+    <footer class="site">
+      <p><a href="../">← All reviews</a> · <a href="../DISCLOSURE.md">Affiliate Disclosure</a> · Waitlist: <a href="mailto:toolsthathelp@agentmail.to">toolsthathelp@agentmail.to</a></p>
+    </footer>
+  </div>
+</body>
+</html>
